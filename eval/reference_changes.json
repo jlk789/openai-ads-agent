@@ -1,0 +1,18 @@
+[
+ {
+  "uid": "2334573937297504",
+  "field": "audience",
+  "from": "consumer",
+  "to": "worker",
+  "why": "Creator describes using ChatGPT in 'my workflow' for research and planning: worker by the definition. Agent was right.",
+  "found_in": "v1"
+ },
+ {
+  "uid": "2868030683614267",
+  "field": "audience",
+  "from": "consumer",
+  "to": "worker",
+  "why": "Landing prompt asks for a 'business topic' learning plan: worker. Agent was right.",
+  "found_in": "v1"
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "run": "full",
+ "n": 53,
+ "field_accuracy": {
+  "product": 0.981,
+  "audience": 0.962,
+  "funnel": 0.906,
+  "offer": 1.0,
+  "creative_type": 0.962,
+  "language": 1.0
+ },
+ "all_fields_correct": 0.868,
+ "disagreements": 10
+}

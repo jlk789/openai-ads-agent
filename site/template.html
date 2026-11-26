@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI Paid Social Readout</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a media-desk readout for a growth leader, dense and exact
+   IDEA a precision instrument: each market read off one scale from awareness to conversion
+   PICTURE stacked funnel bars by market, conversion in orange, sorted by how hard each market asks for the click
+   COLOUR aluminium ground, black ink, orange pointer; graphite at night
+   TYPE Geist 500 titles, Geist text
+   LAYOUT title and key figures across the top, chart full width beneath; findings in two columns; stacks below 600px */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#0b0b0c,#ececee);--mute:light-dark(#55585e,#9a9da3);--rule:light-dark(#c9cbcf,#33363b);--acc:#ff4f00;--mid:light-dark(#8d9098,#6c7078);--low:light-dark(#c4c6cb,#3d4046)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:500;font-size:clamp(30px,4.2vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;max-width:24ch;text-wrap:balance}
+h2{font-weight:500;font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+h3{font-size:17px;font-weight:700;margin:0 0 4px}
+p{margin:0 0 12px;max-width:70ch}
+.lede{font-size:17px;color:var(--mute);max-width:72ch}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin:26px 0 0}
+.figs div{background:var(--card);padding:14px 16px}
+.figs b{display:block;font-size:clamp(26px,3vw,34px);font-weight:500;line-height:1.1;letter-spacing:-.02em}
+.figs span{font-size:14px;color:var(--mute)}
+.chart{margin-top:30px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.5em;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule)}
+.row .lab{font-weight:500}.row .lab small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.bar{display:flex;height:30px}.bar i{display:block;height:100%}
+.bar .aw{background:var(--low)}.bar .co{background:var(--mid)}.bar .cv{background:var(--acc)}
+.row .val{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--acc);white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-top:10px}
+.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.note{font-size:14px;color:var(--mute)}
+.alt{background:var(--card)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.find{border-top:2px solid var(--ink);padding-top:12px}
+.find .fix{font-size:15px;border-left:3px solid var(--acc);padding-left:10px;margin-top:8px}
+.find code,td code{font-size:14px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th{font-weight:500;color:var(--mute);font-size:13px;vertical-align:bottom}
+th:first-child,td:first-child{text-align:left}
+td{font-variant-numeric:tabular-nums}
+.hi{color:var(--acc);font-weight:700}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin:18px 0 8px}
+.st{position:relative;padding:12px 14px 14px;border:1px solid var(--rule);border-right:0;background:var(--card)}
+.st:last-child{border-right:1px solid var(--rule)}
+.st b{display:block;font-size:15px}.st span{font-size:13px;color:var(--mute);display:block;line-height:1.4}
+.st.m{border-top:3px solid var(--acc)}
+.st em{font-style:normal;font-size:13px;color:var(--acc);font-weight:700}
+ol,ul{padding-left:1.2em;margin:0 0 12px;max-width:70ch}li{margin-bottom:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.st:nth-child(3){border-right:1px solid var(--rule)}.st:nth-child(n+4){border-top-width:0}.st.m{border-top-width:3px}}
+@media(max-width:720px){.grid2,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:5.5em minmax(0,1fr) 3.5em}.row .lab small{display:none}.flow{grid-template-columns:minmax(0,1fr)}.st{border-right:1px solid var(--rule);border-top-width:0}.st:first-child{border-top-width:1px}table{font-size:13px}th,td{padding:6px 5px}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .6s ease}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>OpenAI’s top Meta ads tell stories in the US and ask for the click in Japan, India and Brazil</h1>
+<p class="lede">An agent built on the OpenAI API read the 145 highest-impression active ads from the ChatGPT and OpenAI pages in six markets on 23 November 2026. It checked every link and graded itself against 53 hand-labelled ads. Prepared by James Kupka for the Head of Performance Marketing role. Independent; public data only; not affiliated with OpenAI.</p>
+<div class="figs" id="figs"></div>
+<div class="chart" id="chart" aria-label="Funnel mix by market"></div>
+<div class="key"><span><i style="background:var(--acc)"></i>Conversion: install, sign up, try, upgrade</span><span><i style="background:var(--mid)"></i>Consideration: a feature or use case to try now</span><span><i style="background:var(--low)"></i>Awareness: story, safety, brand</span></div>
+<p class="note" style="margin-top:10px">Share of each market’s top ads by funnel stage, as labelled by the agent. Top 15 ChatGPT-page and top 10 OpenAI-page ads per market by impressions (India’s OpenAI page has 5). Meta’s library shows what reached a country, not spend.</p>
+</div></header>
+
+<section class="band alt"><div class="wrap">
+<h2>Six things to fix or decide, most urgent first</h2>
+<div class="grid2">
+<div class="find"><h3>A live UK ad opens ChatGPT with an empty composer</h3>
+<p>The ChatGPT Images caricature ad (Library ID 1436579251705079, running since 21 Sep) links to <code>chatgpt.com/?hints=image&amp;%20prompt=…</code>. The space in the parameter name means the pre-filled prompt never loads. Tested logged out: the correct spelling fills the composer; this link leaves it empty. ChatGPT keeps unsent drafts, which can hide the bug in casual QA.</p>
+<p class="fix">Lint every destination URL at trafficking, and QA prompt links in a clean browser profile.</p></div>
+<div class="find"><h3>Two tagging standards run side by side</h3>
+<p><b>100 of 145</b> ads carry no UTMs: every Business and Enterprise ad, the Play Store installs, the Images prompt links and the Plus and Go pricing ads. Brand and creator-boost campaigns carry a structured campaign and ad name (market, objective, buy type, age band, format) that the agent parses without a model.</p>
+<p class="fix">One naming standard enforced at build (with a Play referrer for store links), so analytics can split B2B and app spend by campaign without platform exports.</p></div>
+<div class="find"><h3>Sales ads say “Sign Up” and open a contact form</h3>
+<p><b>13</b> ads in the UK, Germany, Brazil and Japan, mostly for Enterprise, pair a “Sign Up” button with the contact-sales page. <b>8</b> in Germany, Brazil and Japan open the English form, while sibling ads in Brazil and Japan link to <code>/pt-BR/</code> and <code>/ja-JP/</code> versions.</p>
+<p class="fix">Use Meta’s “Contact us” or “Get quote” button and the local-language form; test which lifts sales-qualified leads.</p></div>
+<div class="find"><h3>US creative is OpenAI’s whole page presence in India</h3>
+<p>All <b>5</b> active OpenAI-page ads reaching India are US creative: 3 carry US campaign names (Teens, Two Blind Brothers) and 2 are an English Codex creator ad that also runs in the US. Across the UK, Brazil, India and Japan, <b>6</b> rows come from US-named campaigns. The library shows reach, not targeting, so this may be deliberate spillover.</p>
+<p class="fix">Confirm it is intended. If not, add country exclusions; if it is, localize the landing pages.</p></div>
+<div class="find"><h3>English creative ranks in non-English markets</h3>
+<p>English ads sit among the top 25 in Germany (<b>2</b>), Brazil (<b>4</b>) and Japan (<b>3</b>), led by the global “Imagine what you make” Images spots, which link to an English pre-filled prompt.</p>
+<p class="fix">Test a localized cut against the English one in each market before scaling either.</p></div>
+<div class="find"><h3>11 ads don’t do the job their campaign was bought for</h3>
+<p>29 ads carry an awareness or consideration objective in their campaign name. For <b>11</b>, the agent’s reading still disagrees after escalation: German ChatGPT Work feature demos sit in a reach campaign; creator boosts in consideration campaigns read as storytelling.</p>
+<p class="fix">These go to a person. Either the label is wrong, or the creative and the buy are mismatched.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Each market is run differently</h2>
+<p>Counts of the top ads per market. Active-ad counts and Google figures are the libraries’ own rounded numbers.</p>
+<div class="scroll"><table id="mt"></table></div>
+<p class="note" style="margin-top:10px">B2B = ChatGPT Business or Enterprise. English = copy not in the market’s language (English counts as local in the US, UK and India). Google = ads pointing to chatgpt.com in Google’s Ads Transparency Center, all time.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>How the agent works</h2>
+<p>Rules handle anything that can be known for certain. The model handles judgment, without seeing the UTMs: campaign names say <code>b2b</code> and <code>youth_safety</code>, which would make the labels look right while proving nothing.</p>
+<div class="flow">
+<div class="st"><b>Collect</b><span>Meta Ad Library, ChatGPT and OpenAI pages, 6 markets; Google counts</span><em>145 ads</em></div>
+<div class="st"><b>Check</b><span>UTM parser, link and locale rules. No model</span><em>7 checks</em></div>
+<div class="st m"><b>Label</b><span>gpt-5.4-mini, strict JSON schema, 6 fields</span><em>132 unique ads</em></div>
+<div class="st m"><b>Escalate</b><span>gpt-5.5 when input is truncated or the label contradicts the campaign objective</span><em id="esc"></em></div>
+<div class="st"><b>Grade</b><span>53 hand-labelled ads; every disagreement logged</span><em id="grade"></em></div>
+<div class="st"><b>Human queue</b><span>Rows the models and the campaign still disagree on</span><em id="hq"></em></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+<div>
+<h2>One prompt revision took it from 62% to 91%, and the failures taught more</h2>
+<div class="scroll"><table id="ev"></table></div>
+<p class="note" style="margin-top:8px">Share of the 53 reference ads with each field right. “All six” is the bar that matters.</p>
+</div>
+<div>
+<ol>
+<li><b>Most errors were my definitions, not the model.</b> 17 of v1’s 28 misses came from two gaps: a “Try ChatGPT Business” headline is a trial offer, and a story with a “Learn more” button is still awareness. OpenAI’s own campaign names agree with the second.</li>
+<li><b>Self-reported confidence was useless.</b> It averaged 0.96; wrong labels scored up to 0.99, so a confidence threshold never escalated anything. v2 escalates on evidence instead.</li>
+<li><b>The reference was wrong twice.</b> Both corrections are logged, not quietly fixed.</li>
+<li><b>My pipeline caused one error.</b> Captions cut at 220 characters dropped the button; v2 flags truncated input and escalates it.</li>
+<li><b>One run isn’t a benchmark.</b> The same prompt scored 90.6% and 86.8% on two runs. A prompt change counts only if it beats that spread over three runs.</li>
+</ol>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap cols">
+<div>
+<h2>First test: are India’s Images install ads adding users, or buying ones already coming?</h2>
+<p>India is the clearest case for an incrementality read. <b>15 of 20</b> top ads ask for the click, <b>11</b> sell ChatGPT Images, and <b>5</b> go straight to the Play Store. Where organic demand is strong, some of those installs would happen anyway.</p>
+<ol>
+<li><b>Design.</b> Geo holdout on Meta by state. Pair states on eight weeks of new weekly actives; pause the Images install campaigns in one state of each pair at random. Four weeks live, two weeks of follow-up.</li>
+<li><b>Primary metric.</b> Incremental new users still active in their second week, from first-party data. Installs are secondary.</li>
+<li><b>Secondary.</b> Plus and Go upgrades by day 30; cost per incremental retained user against the current cost per install.</li>
+<li><b>Guardrails.</b> Hold Google and brand budgets flat. Watch organic installs and brand search in holdout states for substitution.</li>
+<li><b>Read.</b> Synthetic-control estimate with an interval. Set the detectable effect from pre-period variance before launch, and cross-check with Meta Conversion Lift on the same campaigns.</li>
+</ol>
+</div>
+<div>
+<h3>A cheaper test to run alongside</h3>
+<p>Many ads link to chatgpt.com with a pre-filled prompt; others link to the home page or the Play Store. Run the same creative with and without the prompt link (Meta A/B test) and measure first message sent in the session. The broken UK link shows what an empty composer looks like; this test prices it.</p>
+<h3 style="margin-top:22px">Limits</h3>
+<ul class="note">
+<li>Top 25 by impressions per market, from what reached each country. No spend, no targeting.</li>
+<li>Google creatives render as images; only counts were taken.</li>
+<li>One person labelled the reference set. Accuracy means agreement with written definitions.</li>
+<li>Link tests ran logged out in one desktop browser.</li>
+</ul>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p>Code, data, prompts and failure log: the <code>openai-ads-agent</code> repository (Python, OpenAI Responses API with Structured Outputs). Models: <code>gpt-5.4-mini-2026-03-17</code>, escalating to <code>gpt-5.5</code>. Sources: <a href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=US&amp;search_type=page&amp;view_all_page_id=616148004918000">Meta Ad Library, ChatGPT page</a>, <a href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=US&amp;search_type=page&amp;view_all_page_id=434609730060978">Meta Ad Library, OpenAI page</a>, <a href="https://adstransparency.google.com/?region=US&amp;domain=chatgpt.com">Google Ads Transparency Center</a>. Collected 23 Nov 2026.</p>
+<p>James Kupka · <a href="https://www.linkedin.com/in/jameskupka">linkedin.com/in/jameskupka</a> · james@kupka.ca</p>
+</div></footer>
+
+<script>
+{
+const D=/*DATA*/null;
+const pct=(a,n)=>Math.round(100*a/n);
+const mk=[...D.markets].sort((a,b)=>a.cv/a.n-b.cv/b.n);
+document.getElementById('chart').innerHTML=mk.map(x=>`<div class="row"><div class="lab">${x.m}<small>${x.name}, ${x.n} ads</small></div><div class="bar" role="img" aria-label="${x.name}: ${pct(x.cv,x.n)}% conversion"><i class="cv" style="width:${pct(x.cv,x.n)}%"></i><i class="co" style="width:${pct(x.co,x.n)}%"></i><i class="aw" style="width:${100-pct(x.cv,x.n)-pct(x.co,x.n)}%"></i></div><div class="val">${pct(x.cv,x.n)}%</div></div>`).join('');
+const S=D.score, M=D.meta;
+const f=[["145","top ads read in 6 markets, 132 unique"],[Math.round(S.v2.all_fields_correct*100)+"%","of reference ads with all six labels right, up from "+Math.round(S.v1.all_fields_correct*100)+"%"],["1","live ad with a broken landing link"],[M.full.needs_human,"ads sent to a person, of "+M.full.n]];
+document.getElementById('figs').innerHTML=f.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+document.getElementById('esc').textContent=M.full.escalated+" escalated";
+document.getElementById('grade').textContent=Math.round(S.v2.all_fields_correct*100)+"% all right";
+document.getElementById('hq').textContent=M.full.needs_human+" ads";
+const c=[["Market","name"],["Top ads","n"],["Conversion","cv"],["Creator","creator"],["Images","images"],["B2B","b2b"],["Play Store","app"],["English","eng"],["With UTMs","utm"],["Active, ChatGPT page","chatgpt"],["Active, OpenAI page","openai"],["Google ads","google"]];
+document.getElementById('mt').innerHTML=`<thead><tr>${c.map(([h])=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${D.markets.map(x=>`<tr>${c.map(([,k])=>`<td${k==='cv'?' class="hi"':''}>${x[k]}</td>`).join('')}</tr>`).join('')}</tbody>`;
+const F=[["Product","product"],["Audience","audience"],["Funnel","funnel"],["Offer","offer"],["Creative type","creative_type"],["Language","language"]];
+const R=[["v1",S.v1],["v2",S.v2],["v2, rerun",S.full]];
+const p1=v=>(v*100).toFixed(1)+"%";
+document.getElementById('ev').innerHTML=`<thead><tr><th>Field</th>${R.map(([h])=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${F.map(([h,k])=>`<tr><td>${h}</td>${R.map(([,s])=>`<td>${p1(s.field_accuracy[k])}</td>`).join('')}</tr>`).join('')}<tr><td><b>All six</b></td>${R.map(([,s])=>`<td class="hi">${p1(s.all_fields_correct)}</td>`).join('')}</tr></tbody>`;
+}
+</script>
+</body>
+</html>

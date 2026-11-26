@@ -1,0 +1,7 @@
+{"checked": "2026-11-23", "browser": "Claude desktop built-in browser, logged out of ChatGPT, Windows",
+ "tests": [
+  {"case": "malformed param, test prompt", "url": "https://chatgpt.com/?hints=image&%20prompt=Draw%20a%20small%20red%20test%20square", "composer": ""},
+  {"case": "control: correct param, same prompt", "url": "https://chatgpt.com/?hints=image&prompt=Draw%20a%20small%20red%20test%20square", "composer": "Draw a small red test square"},
+  {"case": "exact destination of GB ad 1436579251705079 (fbclid removed), after clearing the saved draft", "url": "https://chatgpt.com/?hints=image&%20prompt=Create%20a%20caricature%20of%20me%20and%20my%20job%20based%20on%20everything%20you%20know%20about%20me.%20First%2C%20ask%20me%20to%20upload%20a%20picture%20of%20myself%20if%20I%20have%20not%20done%20so.", "composer": ""}
+ ],
+ "note": "A third run before clearing showed the control text: ChatGPT keeps an unsent draft in local storage, which would hide this bug in casual QA. Logged-in behaviour and the mobile app were not tested."}

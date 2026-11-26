@@ -1,0 +1,190 @@
+{
+"market": "JP",
+"page": "OpenAI",
+"page_id": "434609730060978",
+"collected": "2026-11-23",
+"sort": "total_impressions desc",
+"active_count": "~26",
+"ads": [
+{
+"id": "1683084-703235190",
+"start": "Oct 6, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:30",
+"imgs": 1,
+"text": "ChatGPT for Teens is designed to help teens think critically and learn, with built-in protections for teens and additional controls for parents. | ChatGPT for Teens | Learn how ChatGPT helps teens learn and create with b",
+"link": {
+"host": "chatgpt.com",
+"path": "/parent-resources/",
+"camp": "07323169_us_rpt_oai_awa_262h_youth_safety_na_soc_met_reach_07338528",
+"cont": "07323169_youth_safety_us_soc_met_met_cpm_auc_cpm_262h_mlti_a25pl_nu_vid_nu_reach_pr_na_07341143",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1786805-005707170",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "組織の情報や業務の背景を ChatGPT に取り込むことで、より的確な意思決定と業務の効率化につなげられます。 | ChatGPT Enterprise を今すぐ試す | Sign Up",
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1629459-255308692",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "アクセス権を管理し、企業データを保護しながら、AI の責任ある導入を進めましょう。 | ChatGPT Enterprise を今すぐ試す | Sign Up",
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1696089-135470740",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "ChatGPT Enterprise で、新次元の生産性を実現 | ChatGPT Enterprise を使ってみる | Sign Up",
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1468098-381386394",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "ChatGPT Enterprise で、仕事の進め方を刷新 | ChatGPT Enterprise を使ってみる | Sign Up",
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1855808-465428004",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "ChatGPT Business で、仕事の進め方を刷新 | ChatGPT Business を使ってみる | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/ja-JP/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1051655-194560187",
+"start": "Oct 29, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "施策の評価も、提案の準備も完了。ChatGPT Business で、チームの判断をもっと確かに | ChatGPT Business を始めよう | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/ja-JP/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1415581-951638777",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "ChatGPT Business で、チームの重要な目標達成を後押し | ChatGPT Business を使ってみる | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/ja-JP/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2200846-647169293",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "権限、ワークスペース設定、社内データの管理機能を搭載。社内で安心して利用できます。 | 営業担当に問い合わせる | Sign Up",
+"link": {
+"host": "openai.com",
+"path": "/ja-JP/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1818329-082693783",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "ChatGPT Business なら、組織の成長に合わせて、業務もスムーズに広がります。 | ChatGPT Business をはじめる | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/ja-JP/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+}
+]
+}

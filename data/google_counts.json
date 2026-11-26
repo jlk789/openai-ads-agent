@@ -1,0 +1,10 @@
+{"source": "Google Ads Transparency Center, domain=chatgpt.com, any time, all platforms", "collected": "2026-11-23",
+ "note": "Counts are Google's rounded display values. Advertiser accounts shown: OpenAI OpCo, LLC (verified). Creative text renders in iframes/images and was not extracted.",
+ "counts": {
+  "US": {"all": "~5K", "text": "~3K", "image": "~300", "video": "~2K"},
+  "GB": {"all": "~3K", "text": "~2K", "image": "~200", "video": "~2K"},
+  "DE": {"all": "~5K", "text": "~5K", "image": "~200", "video": "~800"},
+  "BR": {"all": "~2K", "text": "~2K", "image": "62", "video": "~700"},
+  "IN": {"all": "~5K", "text": "~3K", "image": "~300", "video": "~2K"},
+  "JP": {"all": "~3K", "text": "~2K", "image": "89", "video": "~800"}
+ }}

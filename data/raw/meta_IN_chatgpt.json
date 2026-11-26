@@ -1,0 +1,280 @@
+{
+"market": "IN",
+"page": "ChatGPT",
+"page_id": "616148004918000",
+"collected": "2026-11-23",
+"sort": "total_impressions desc",
+"active_count": "~170",
+"ads": [
+{
+"id": "1774774-703756698",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Create a ‘Mini Me’ photo with ChatGPT Images | 1. Download the app | 2. Upload a photo | 3. Post the result | Try ChatGPT Images for free | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "2638524-769910300",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:16",
+"imgs": 1,
+"text": "Try ChatGPT for a free hairstyle analysis | 1. Download the app | 2. Upload your photo | 3. Get your hairstyle analysis | Try ChatGPT Images for free | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "1928407-375244309",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "See how it looks on you with ChatGPT. | Try ChatGPT for free | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "2846689-8142981493",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Turn yourself into your own caricature with ChatGPT Images. | Try ChatGPT Images for free | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "1491639-699462323",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Turn yourself into your own caricature with ChatGPT Images. | Try ChatGPT Images for free | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "1076741-188484588",
+"start": "Oct 7, 2026",
+"multi": true,
+"nads": 3,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "खुद को देखें एक अलग दौर में | अपनी फ़ोटो अपलोड करें और ChatGPT इमेजेस के साथ '80s के दशक में लौट जाएँ. | ChatGPT मुफ़्त में आज़माएँ | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "80 के दशक की फ़ोटो बनाओ: लकड़ी की मेज़ पर कैसेट, एक कवर पर मेरा वही चेहरा. ऊपर से शॉट, हेडफ़ोन, केस,",
+"keys": "hints"
+}
+},
+{
+"id": "1137088-432317430",
+"start": "Oct 7, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Same you, different decade. | Upload your photo and try ’80s flashback in ChatGPT Images. | Try ChatGPT for free | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Using my photo, keep my exact identity. Create a 1980s overhead snapshot of cassette tapes scattered",
+"keys": "hints"
+}
+},
+{
+"id": "1531227-802093337",
+"start": "Sep 9, 2026",
+"multi": true,
+"nads": 3,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Turn yourself into a cartoon with ChatGPT Images | Try ChatGPT Images for free | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Ask for ONE clear adult photo and EXACTLY FIVE ordered interests. STOP and WAIT. ONLY that photo. No",
+"keys": "no_universal_links"
+}
+},
+{
+"id": "1446792-270849453",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "With ChatGPT Plus, track new listings in one dashboard and automatically email agents to request viewings. | Upgrade to ChatGPT Plus | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/plans/plus/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1092197-509924471",
+"start": "Sep 9, 2026",
+"multi": true,
+"nads": 3,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Turn yourself into a cartoon with ChatGPT Images | Try ChatGPT Images for free | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Ask for ONE clear adult photo and EXACTLY FIVE ordered interests. STOP and WAIT. ONLY that photo. No",
+"keys": "no_universal_links"
+}
+},
+{
+"id": "1237575-855602815",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "With ChatGPT Plus, analyse your spending, uncover forgotten subscriptions and get help cancelling them. | Upgrade to ChatGPT Plus | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/plans/plus/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1778708-036754292",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "With ChatGPT Plus, find appointments that fit your schedule and have them booked for you. | Upgrade to ChatGPT Plus | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/plans/plus/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2176085-483288844",
+"start": "Sep 9, 2026",
+"multi": true,
+"nads": 3,
+"adv": "ChatGPT",
+"video": "0:11",
+"imgs": 1,
+"text": "Koi bhi image size aur 2K quality ke saath bade sapne dekho. Ab ChatGPT images ke saath. | ChatGPT Images muft mein try kijiye | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Mere paas ek idea hain jise sach karna hai. Mujhe uske liye ek specific size mein image banane mein ",
+"keys": "hints"
+}
+},
+{
+"id": "2234666-707431555",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:12",
+"imgs": 1,
+"text": "ChatGPT इमेजेस को प्रॉम्प्ट कीजिए और हाइपर-रियलिस्टिक सीन, डिटेल्ड लैंडस्केप और विविड इमेजेस तेज़ी से बनाइए. | ChatGPT इमेजेस ट्राय करें | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "धूप भरी वैली का एरियल व्यू. नीली लेक, हरियाली, नदियाँ और पहाड़. वाइड व्यू, सॉफ्ट ग्लो, हल्का डबल एक्",
+"keys": "hints"
+}
+},
+{
+"id": "1710566-800788821",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "With ChatGPT Plus, you can choose the smartest model for your most complex tasks. | Upgrade to ChatGPT Plus | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/plans/plus/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+}
+]
+}

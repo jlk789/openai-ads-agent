@@ -1,0 +1,280 @@
+{
+"market": "DE",
+"page": "ChatGPT",
+"page_id": "616148004918000",
+"collected": "2026-11-23",
+"sort": "total_impressions desc",
+"active_count": "~92",
+"ads": [
+{
+"id": "1839688-164147540",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:30",
+"imgs": 1,
+"text": "Mit ChatGPT Work machst du aus Entwürfen fertige Ergebnisse zum Teilen. | Bring Aufgaben zu Ende | Aufgaben einfach erledigen | Learn More",
+"link": {
+"host": "openai.com",
+"path": "/de-DE/chatgpt-work/",
+"camp": "07597607_de_b2b_knowledge_worker_awa_26q4_knowledge_workers_sustain_na_soc_met_reach_07597801",
+"cont": "07597607_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_vid_2p_knowledge_workers_pr_sustain_07598255",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "2931421-9578235946",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr"
+}
+},
+{
+"id": "1324704-423041507",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:30",
+"imgs": 1,
+"text": "Mit ChatGPT Work machst du aus Projektinfos eine Website für dein Team. | Bau eine Website fürs Team | Alle Infos auf einen Blick | Learn More",
+"link": {
+"host": "openai.com",
+"path": "/de-DE/chatgpt-work/",
+"camp": "07597607_de_b2b_knowledge_worker_awa_26q4_knowledge_workers_sustain_na_soc_met_reach_07597801",
+"cont": "07597607_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_vid_2p_knowledge_workers_pr_sustain_07598255",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1492998-597221362",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:10",
+"imgs": 1,
+"text": "Sag ChatGPT Work, was ansteht - und plane und erledige deine Aufgaben. | Erledige Arbeit unterwegs | Den ganzen Tag dranbleiben | Learn More",
+"link": {
+"host": "openai.com",
+"path": "/de-DE/chatgpt-work/",
+"camp": "07597607_de_b2b_knowledge_worker_awa_26q4_knowledge_workers_sustain_na_soc_met_reach_07597801",
+"cont": "07597607_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_vid_2p_knowledge_workers_pr_sustain_07598255",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1443886-400552665",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "listenwissen.de with ChatGPT",
+"video": "1:22",
+"imgs": 1,
+"text": "Anzeige I Die Einkaufsplanung hat mich lange Zeit ehrlich gesagt richtig genervt, weil wir sie irgendwie nicht richtig im Griff hatten. | Ich habe mir vor ein paar Wochen aber einen Workflow gebaut, der extrem zeitsparen",
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1450487-590394484",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "twobirdsexploring with ChatGPT",
+"video": "2:09",
+"imgs": 1,
+"text": "Werbung | Baby Prep: Waffeln fürs Wochenbett und endlich mehr Überblick. 🧇🤍 | Babysachen sortiert, Kliniktasche angefangen, Essen vorgekocht… und trotzdem die Frage: Was ist eigentlich schon erledigt und was fehlt noc",
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1062195-556787463",
+"start": "Oct 30, 2026",
+"multi": false,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 8,
+"text": "Anwält:innen brauchen mehr Zeit und eine KI, der sie vertrauen können. | Wische, um zu erfahren, wie Legora, das auf Modellen von OpenAI basiert, beides liefert. | OPENAI.COM | Schnellere, umfassendere juristische Arbeit",
+"link": {
+"host": "openai.com",
+"path": "/index/legora-agentic-operating-system-for-legal-work/",
+"camp": "07564342_de_b2b_bdm_awa_26q4_intelligence_at_work_na_soc_met_reach_07564513",
+"cont": "07564342_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a25pl_nu_mlt_2p_intelligence_at_work_pr_na_07564527",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "4661858-867378142",
+"start": "Oct 30, 2026",
+"multi": false,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:10",
+"imgs": 1,
+"text": "Mehr Zeit für individuelle Beurteilung und Strategie. | Genau das bietet Legora Anwält:innen – mithilfe von OpenAI-Modellen. | OPENAI.COM | Mehr Zeit für die Arbeit, die Anwält:innen am besten leisten | Learn more",
+"link": {
+"host": "openai.com",
+"path": "/index/legora-agentic-operating-system-for-legal-work/",
+"camp": "07564342_de_b2b_bdm_awa_26q4_intelligence_at_work_na_soc_met_reach_07564513",
+"cont": "07564342_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a25pl_nu_mlt_2p_intelligence_at_work_pr_na_07564527",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1124755-526955742",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "Alittlebigchaos with ChatGPT",
+"video": "0:56",
+"imgs": 1,
+"text": "Anzeige - Es wird ernst, Leute. Wir ziehen um. Mich hat eine Freundin letztens gefragt ob ich mich freue und JA, ich freu mich wahnsinnig, aber vor dem Umzug gibt es einfach noch so so viel zu tun, dass mein Kopf aktuell",
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1587836-153078929",
+"start": "Oct 7, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Gleiches Gesicht, anderes Jahrzehnt. | Lade dein Foto hoch und gönn dir den 80er-Flashback – in ChatGPT Bilder. | ChatGPT kostenlos testen | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Nimm mein Foto; behalte meine Identität, mein Gesicht, meinen Hautton und mein Alter bei. Es ist 198",
+"keys": "hints"
+}
+},
+{
+"id": "2840522-2642462260",
+"start": "Oct 8, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Wohnträume in Sekundenschnelle zum Leben erwecken. | ChatGPT Bilder ausprobieren | Sign Up",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Falls kein Innenraumbild vorhanden ist, danach fragen. Illustriere einen edlen MCM-Innenraum: Nussba",
+"keys": "hints"
+}
+},
+{
+"id": "1670840-787903557",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr"
+}
+},
+{
+"id": "1876321-233814525",
+"start": "Oct 30, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Es begann mit Legoras eigenen Vertraulichkeitsvereinbarungen. | Jetzt helfen die Modelle von OpenAI den Anwält:innen des Unternehmens, mehr Arbeit bei Fusionen und Übernahmen intern zu erledigen. | Wie OpenAI Legora mögl",
+"link": {
+"host": "openai.com",
+"path": "/index/legora-agentic-operating-system-for-legal-work/",
+"camp": "07564342_de_b2b_bdm_awa_26q4_intelligence_at_work_na_soc_met_reach_07564513",
+"cont": "07564342_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a25pl_nu_mlt_2p_intelligence_at_work_pr_na_07564527",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1811333-166746340",
+"start": "Nov 12, 2026",
+"multi": false,
+"nads": null,
+"adv": "waltraudbraeuss with ChatGPT",
+"video": "1:03",
+"imgs": 1,
+"text": "Anzeige | Oma möchte ihren Garten herbstlich gestalten und Enkel Felix zeigt ihr, wie @chatgpt ihr dabei helfen kann. 🍂 Gemeinsam sammeln wir Ideen und planen einen gemütlichen Herbstgarten, in dem man die goldene Jahre",
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07605633_de_b2c_boosting_cns_26q4_grannies_b2cgrannies_soc_met_grannies_07605772",
+"cont": "07605633_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_grannies_07620365",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1780478-659844227",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "ByChanny with ChatGPT",
+"video": "1:01",
+"imgs": 0,
+"text": "Anzeige Seit Wilma da ist gibt’s hier überdurchschnittliches Chaos und ihr kennt mich 🌝: ich kann mich bei Unordnung einfach nicht konzentrieren und außerdem wollen wir es doch cozy haben für die Jahreszeiten die jetzt ",
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+}
+]
+}

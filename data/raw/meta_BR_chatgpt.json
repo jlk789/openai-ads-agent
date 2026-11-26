@@ -1,0 +1,280 @@
+{
+"market": "BR",
+"page": "ChatGPT",
+"page_id": "616148004918000",
+"collected": "2026-11-23",
+"sort": "total_impressions desc",
+"active_count": "~130",
+"ads": [
+{
+"id": "2139574-936927437",
+"start": "Oct 26, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:10",
+"imgs": 1,
+"text": "Conheça ChatGPT | Ficou fácil finalizar seu projeto. | See Details",
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/work/",
+"camp": "07220663_br_brd_brd_mul_2026_knowledge_workers_na_soc_met_reach_07220683",
+"cont": "07220663_interest_reach_soc_met_met_rch_auc_flat_2026_mlti_a2554_nu_vid_2p_knowledge_workers_pr_na_07545519",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "3322254-657976347",
+"start": "Nov 5, 2026",
+"multi": false,
+"nads": null,
+"adv": "Roberta Miranda with ChatGPT",
+"video": "1:30",
+"imgs": 1,
+"text": "Pedi um look à la Rainha do Sertanejo e o @ChatGPTbrasil entendeu o recado! Com a minha calça brilhante e meu chapéu, do jeitinho que a Roberta Miranda gosta. Eu gostei não, eu amei! Já ganhou até apelido: Robertinha. Es",
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/",
+"camp": "07465475_br_brd_brd_awa_2026_circuito-sertanejo_na_soc_met_reach_07465504",
+"cont": "07465475_interest_sertanejo_soc_met_ins_rch_auc_cvv_26q4_mlti_a18pl_nu_vid_2p_circuito-sertanejo_pr_con_07574378",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "2217283-738851065",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Visualizar a transformação da sua casa nunca foi tão fácil. | Crie imagens com ChatGPT. | Experimente o ChatGPT gratuitamente. | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "2334573-937297504",
+"start": "Oct 7, 2026",
+"multi": false,
+"nads": null,
+"adv": "propdepartment with ChatGPT",
+"video": "2:54",
+"imgs": 1,
+"text": "Let me show you how I use ChatGPT as part of my workflow! It helps me research, plan, and learn faster so I can spend more time on the fun stuff. @chatgpt #chatgpt_partner | CHATGPT.COM | propdepartment | See details",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me plan and complete a technical build that combines different hardware, software, or systems. ",
+"keys": ""
+}
+},
+{
+"id": "1437530-358338470",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Vire um desenho divertido com o ChatGPT Imagens | Experimente grátis | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "1827348-614971129",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Descubra uma nova forma de fazer seu negócio crescer com o ChatGPT Anúncios. | Anuncie hoje no ChatGPT | Sign Up",
+"link": {
+"host": "ads.openai.com",
+"path": "/pt-BR",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1378697-370712606",
+"start": "Oct 16, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Vire uma caricatura com o ChatGPT Images. | Experimente o ChatGPT Images grátis. | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "2464467-210629710",
+"start": "Oct 16, 2026",
+"multi": false,
+"nads": 2,
+"adv": "Camilla de Lucas with ChatGPT",
+"video": "1:33",
+"imgs": 1,
+"text": "Eu só queria saber até onde essa história ia chegar e o @chatgptbrasil simplesmente embarcou comigo nessa KKKKK, juro! | Assistam até o final! 🤫",
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/",
+"camp": "07220663_br_brd_brd_mul_2026_knowledge_workers_na_soc_met_ugc_boosting_07520024",
+"cont": "07220663_interest_soc_met_met_vdv_auc_flat_26q4_mlti_a2554_nu_spr_2p_b2c_boosting_pr_na_07520053",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1006483-005803456",
+"start": "Oct 16, 2026",
+"multi": true,
+"nads": 3,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Sonhe alto com qualquer tamanho de imagem, agora no ChatGPT Imagens. | Crie com o ChatGPT Imagens | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "2905021-9221270880",
+"start": "Oct 5, 2026",
+"multi": false,
+"nads": null,
+"adv": "paulofaguiar with ChatGPT",
+"video": "1:31",
+"imgs": 1,
+"text": "Quer começar a usar IA melhor, mas não sabe como começar? Esse video é pra você.🦾 | ChatGPT Work: do Zero ao Pro é uma série pra quem acompanha tudo isso acontecendo e ainda tá tentando entender como trazer a IA pro pró",
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/work/",
+"camp": "07220663_br_brd_brd_mul_2026_knowledge_workers_na_soc_met_boost_creators_07469219",
+"cont": "07220663_interest_soc_met_ins_rch_auc_flat_26q4_mlti_a2554_nu_vid_2p_knowledge_workers_pr_ha_07468961",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1708559-167615452",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:15",
+"imgs": 1,
+"text": "Bring any idea to life in any image size with ChatGPT Images. | Imagine what you make | Learn More",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr"
+}
+},
+{
+"id": "1509380-801211608",
+"start": "Oct 26, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:10",
+"imgs": 1,
+"text": "Seu projeto avança com ChatGPT . | Uma boa ideia merece sair do papel. | See Details",
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/work/",
+"camp": "07220663_br_brd_brd_mul_2026_knowledge_workers_na_soc_met_reach_07220683",
+"cont": "07220663_interest_reach_soc_met_met_rch_auc_flat_2026_mlti_a2554_nu_vid_2p_knowledge_workers_pr_na_07545519",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "2360489-028094445",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Encontre sua melhor paleta de cores com o ChatGPT grátis | 1. Clique | 2. Envie sua foto | 3. Receba sua análise | Experimente o ChatGPT agora | Install Now",
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "3824223-5635420870",
+"start": "Sep 15, 2026",
+"multi": false,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:30",
+"imgs": 1,
+"text": "Descubra como Thais Martan usa o ChatGPT Work para otimizar processos e liberar tempo para decisões importantes do negócio. | CHATGPT.COM | ChatGPT | Learn more",
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/work/",
+"camp": "07220663_br_brd_brd_mul_2026_knowledge_workers_na_soc_met_thruplays_07346977",
+"cont": "07220663_interest_soc_met_met_vdv_auc_flat_26q3_mlti_a2554_nu_vid_2p_knowledge_workers_pr_na_07346985",
+"prompt": null,
+"keys": "utm_source,utm_medium,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "2931421-9578235946",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr"
+}
+}
+]
+}

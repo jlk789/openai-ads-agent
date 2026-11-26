@@ -1,0 +1,14 @@
+{
+ "run": "v2",
+ "prompt": "v2",
+ "model": "gpt-5.4-mini-2026-03-17",
+ "escalate": "gpt-5.5",
+ "threshold": 0.6,
+ "n": 53,
+ "errors": 0,
+ "escalated": 13,
+ "needs_human": 4,
+ "tokens_in": 82609,
+ "tokens_out": 8632,
+ "seconds": 21.2
+}
