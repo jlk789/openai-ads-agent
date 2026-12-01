@@ -1,0 +1,347 @@
+{
+ "US": {
+  "product": {
+   "general": 12,
+   "images": 8,
+   "paid_plan": 2,
+   "teens": 3
+  },
+  "audience": {
+   "consumer": 18,
+   "worker": 3,
+   "parents": 3,
+   "business_buyer": 1
+  },
+  "funnel": {
+   "consideration": 9,
+   "awareness": 13,
+   "conversion": 3
+  },
+  "offer": {
+   "none": 24,
+   "free": 1
+  },
+  "creative_type": {
+   "creator_partnership": 5,
+   "product_message": 13,
+   "brand_campaign": 1,
+   "customer_story": 6
+  },
+  "language": {
+   "en": 25
+  },
+  "dest": {
+   "web": 24,
+   "app_store": 1
+  },
+  "tracking": {
+   "no_utm": 17,
+   "utm": 8
+  },
+  "landing": {
+   "product_with_prompt": 8,
+   "product": 11,
+   "app_store": 1,
+   "brand_site": 5
+  },
+  "flags": {
+   "no_utm": 17
+  }
+ },
+ "GB": {
+  "product": {
+   "images": 4,
+   "work": 5,
+   "general": 3,
+   "voice": 2,
+   "ads_platform": 1,
+   "teens": 1,
+   "business": 7,
+   "enterprise": 2
+  },
+  "audience": {
+   "consumer": 8,
+   "worker": 5,
+   "business_buyer": 10,
+   "advertisers": 1,
+   "parents": 1
+  },
+  "funnel": {
+   "consideration": 10,
+   "awareness": 2,
+   "conversion": 13
+  },
+  "offer": {
+   "none": 12,
+   "free": 3,
+   "ad_credits": 1,
+   "trial": 9
+  },
+  "creative_type": {
+   "product_message": 20,
+   "creator_partnership": 5
+  },
+  "language": {
+   "en": 25
+  },
+  "dest": {
+   "web": 25
+  },
+  "tracking": {
+   "no_utm": 14,
+   "utm": 11
+  },
+  "landing": {
+   "product_with_prompt": 3,
+   "brand_site": 8,
+   "product": 14
+  },
+  "flags": {
+   "no_utm": 14,
+   "taxonomy_break": 4,
+   "malformed_param": 1,
+   "market_spillover": 1,
+   "cta_mismatch": 2
+  }
+ },
+ "DE": {
+  "product": {
+   "work": 3,
+   "images": 2,
+   "general": 7,
+   "voice": 1,
+   "ads_platform": 2,
+   "enterprise": 2,
+   "business": 8
+  },
+  "audience": {
+   "worker": 3,
+   "consumer": 10,
+   "business_buyer": 11,
+   "advertisers": 1
+  },
+  "funnel": {
+   "consideration": 12,
+   "awareness": 1,
+   "conversion": 12
+  },
+  "offer": {
+   "none": 15,
+   "ad_credits": 1,
+   "trial": 9
+  },
+  "creative_type": {
+   "product_message": 18,
+   "creator_partnership": 5,
+   "customer_story": 1,
+   "brand_campaign": 1
+  },
+  "language": {
+   "de": 23,
+   "en": 2
+  },
+  "dest": {
+   "web": 25
+  },
+  "tracking": {
+   "utm": 11,
+   "no_utm": 14
+  },
+  "landing": {
+   "brand_site": 7,
+   "product_with_prompt": 2,
+   "product": 16
+  },
+  "flags": {
+   "no_utm": 14,
+   "not_localized": 2,
+   "taxonomy_break": 5,
+   "unlocalized_destination": 2,
+   "cta_mismatch": 2
+  }
+ },
+ "BR": {
+  "product": {
+   "images": 7,
+   "general": 4,
+   "ads_platform": 2,
+   "paid_plan": 3,
+   "business": 8,
+   "enterprise": 1
+  },
+  "audience": {
+   "consumer": 13,
+   "worker": 1,
+   "advertisers": 2,
+   "business_buyer": 9
+  },
+  "funnel": {
+   "conversion": 18,
+   "consideration": 4,
+   "awareness": 3
+  },
+  "offer": {
+   "free": 3,
+   "none": 10,
+   "ad_credits": 1,
+   "price": 2,
+   "trial": 9
+  },
+  "creative_type": {
+   "product_message": 22,
+   "creator_partnership": 1,
+   "brand_campaign": 1,
+   "customer_story": 1
+  },
+  "language": {
+   "pt": 18,
+   "en": 7
+  },
+  "dest": {
+   "app_store": 4,
+   "web": 21
+  },
+  "tracking": {
+   "no_utm": 24,
+   "utm": 1
+  },
+  "landing": {
+   "app_store": 4,
+   "product_with_prompt": 4,
+   "product": 13,
+   "brand_site": 4
+  },
+  "flags": {
+   "no_utm": 24,
+   "not_localized": 7,
+   "market_spillover": 1,
+   "unlocalized_destination": 1,
+   "cta_mismatch": 1
+  }
+ },
+ "IN": {
+  "product": {
+   "images": 10,
+   "paid_plan": 4,
+   "general": 4,
+   "teens": 2,
+   "api_models": 1,
+   "enterprise": 4
+  },
+  "audience": {
+   "consumer": 17,
+   "worker": 1,
+   "parents": 2,
+   "business_buyer": 5
+  },
+  "funnel": {
+   "conversion": 18,
+   "consideration": 2,
+   "awareness": 5
+  },
+  "offer": {
+   "free": 8,
+   "none": 13,
+   "trial": 3,
+   "contact_sales": 1
+  },
+  "creative_type": {
+   "product_message": 21,
+   "creator_partnership": 2,
+   "customer_story": 2
+  },
+  "language": {
+   "en": 20,
+   "hi": 4,
+   "hi-Latn": 1
+  },
+  "dest": {
+   "app_store": 5,
+   "web": 20
+  },
+  "tracking": {
+   "no_utm": 19,
+   "utm": 6
+  },
+  "landing": {
+   "app_store": 5,
+   "product": 7,
+   "product_with_prompt": 7,
+   "brand_site": 6
+  },
+  "flags": {
+   "no_utm": 19,
+   "market_spillover": 6,
+   "cta_mismatch": 4
+  }
+ },
+ "JP": {
+  "product": {
+   "images": 8,
+   "general": 3,
+   "paid_plan": 4,
+   "ads_platform": 1,
+   "teens": 1,
+   "api_models": 1,
+   "enterprise": 5,
+   "business": 2
+  },
+  "audience": {
+   "consumer": 15,
+   "advertisers": 1,
+   "parents": 1,
+   "business_buyer": 8
+  },
+  "funnel": {
+   "consideration": 4,
+   "awareness": 5,
+   "conversion": 16
+  },
+  "offer": {
+   "none": 15,
+   "free": 3,
+   "price": 2,
+   "trial": 5
+  },
+  "creative_type": {
+   "product_message": 21,
+   "brand_campaign": 2,
+   "creator_partnership": 1,
+   "customer_story": 1
+  },
+  "language": {
+   "en": 7,
+   "ja": 18
+  },
+  "dest": {
+   "web": 21,
+   "app_store": 4
+  },
+  "tracking": {
+   "no_utm": 20,
+   "utm": 5
+  },
+  "landing": {
+   "product_with_prompt": 4,
+   "product": 10,
+   "app_store": 4,
+   "brand_site": 7
+  },
+  "flags": {
+   "no_utm": 20,
+   "not_localized": 7,
+   "taxonomy_break": 2,
+   "market_spillover": 3,
+   "unlocalized_destination": 4,
+   "cta_mismatch": 4
+  }
+ },
+ "_rows": {
+  "US": 25,
+  "GB": 25,
+  "DE": 25,
+  "BR": 25,
+  "IN": 25,
+  "JP": 25
+ }
+}

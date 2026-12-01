@@ -1,0 +1,368 @@
+[
+ {
+  "market": "BR",
+  "uid": "1486952900022616",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1486952900022616",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "GB",
+  "uid": "1572137771345552",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1069440752823079",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1124772813884751",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1829627434819554",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1566514075516987",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1494533669189193",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "2725888384496758",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1509708357637297",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1889638352461345",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1173181178490620",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1832044174379389",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "2355253308571682",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "2737011530088166",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "958319863809911",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1191916580037141",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1836180081026955",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1113065304672215",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1156945077271382",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2586133278480064",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2011492222851939",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1181988091440314",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2093237281327093",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2122490561719905",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "3380425528811432",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2592253814618777",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2029129814427330",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "2011492222851939",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "2011492222851939",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1486952900022616",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1486952900022616",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "2592253814618777",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "2592253814618777",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1733301331562928",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1733301331562928",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "US",
+  "uid": "1968108771175351",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1141949978807011",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "4667265033521606",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1152886367329006",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "29702131542745580",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2174628450098486",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "29934465149470107",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2926793481029832",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1474239004202459",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1624425173031111",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2292817634595573",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2301001317350668",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1178454401789079",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2556207274790793",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2011492222851939",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1181988091440314",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1203475522107456",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2093237281327093",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1881038649745820",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1652566013283805",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1866234577719430",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1690373516043158",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1661456868857981",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2122490561719905",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "29288224424120528",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ }
+]

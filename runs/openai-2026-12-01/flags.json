@@ -1,0 +1,1004 @@
+[
+ {
+  "market": "BR",
+  "uid": "2217283738851065",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1708559167615452",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1708559167615452",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "2334573937297504",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "2334573937297504",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "1437530358338470",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1827348614971129",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1006483005803456",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "2360489028094445",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "29314219578235946",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "29314219578235946",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "1133557409122501",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1133557409122501",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "1686965959654178",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "4679309475726900",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1116406157948742",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1173660151994103",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1157287063500619",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1157287063500619",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "29285946871090867",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "29285946871090867",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "1468712415071401",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "1468712415071401",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in BR"
+ },
+ {
+  "market": "BR",
+  "uid": "1476877724365453",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1068030726305942",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1068030726305942",
+  "flag": "unlocalized_destination",
+  "detail": "Destination openai.com/contact-sales/ has no pt-BR path"
+ },
+ {
+  "market": "BR",
+  "uid": "1068030726305942",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "BR",
+  "uid": "1866119834543460",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1101061176295338",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "4784587225198834",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1127153013289935",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1675061570640647",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1671911327673379",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "BR",
+  "uid": "1143352688624284",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "29314219578235946",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "29314219578235946",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in DE"
+ },
+ {
+  "market": "DE",
+  "uid": "1450487590394484",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "DE",
+  "uid": "1443886400552665",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "DE",
+  "uid": "1124755526955742",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "DE",
+  "uid": "1670840787903557",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1670840787903557",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in DE"
+ },
+ {
+  "market": "DE",
+  "uid": "1340520488113390",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1780478659844227",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "DE",
+  "uid": "1773241677096417",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "984910584266225",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "DE",
+  "uid": "1471665185032333",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1471665185032333",
+  "flag": "unlocalized_destination",
+  "detail": "Destination openai.com/contact-sales/ has no de-DE path"
+ },
+ {
+  "market": "DE",
+  "uid": "1471665185032333",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "DE",
+  "uid": "2174367896448166",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1721843286125394",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1827461691730530",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1827461691730530",
+  "flag": "unlocalized_destination",
+  "detail": "Destination openai.com/contact-sales/ has no de-DE path"
+ },
+ {
+  "market": "DE",
+  "uid": "1827461691730530",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "DE",
+  "uid": "1479457447577613",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1671945704507114",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "2212896442946052",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1929934625081044",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "2331310040980996",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "DE",
+  "uid": "1129351869457600",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1708559167615452",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1486453273411325",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "GB",
+  "uid": "1108684562070784",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "GB",
+  "uid": "1436579251705079",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1436579251705079",
+  "flag": "malformed_param",
+  "detail": "A URL parameter name contains whitespace, e.g. '%20prompt'"
+ },
+ {
+  "market": "GB",
+  "uid": "1173060718412506",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "2399459514197691",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "GB",
+  "uid": "1837587074173408",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "GB",
+  "uid": "2962234154111910",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1514426160707069",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1683084703235190",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in GB"
+ },
+ {
+  "market": "GB",
+  "uid": "1418281380374622",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "2394751594596198",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1657552519284972",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1657552519284972",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "GB",
+  "uid": "1623820441984461",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1623820441984461",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "GB",
+  "uid": "1860151338457412",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1498743472309787",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "2127356204544746",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "2036115150430951",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "GB",
+  "uid": "1724513062422801",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1774774703756698",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2638524769910300",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "28466898142981493",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1928407375244309",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1491639699462323",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1446792270849453",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1076741188484588",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1237575855602815",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1778708036754292",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1142595968331257",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2234666707431555",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1731961141877752",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "2176085483288844",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1467318218793148",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1098521139559391",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1683084703235190",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in IN"
+ },
+ {
+  "market": "IN",
+  "uid": "1468712415071401",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in IN"
+ },
+ {
+  "market": "IN",
+  "uid": "1440640934835574",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in IN"
+ },
+ {
+  "market": "IN",
+  "uid": "1437209841724619",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in IN"
+ },
+ {
+  "market": "IN",
+  "uid": "2628611394239076",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in IN"
+ },
+ {
+  "market": "IN",
+  "uid": "1552249823411702",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in IN"
+ },
+ {
+  "market": "IN",
+  "uid": "1694468338687110",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1694468338687110",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "IN",
+  "uid": "28817234237905611",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "28817234237905611",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "IN",
+  "uid": "1155958993467339",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1155958993467339",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "IN",
+  "uid": "1708380677314766",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "IN",
+  "uid": "1708380677314766",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "JP",
+  "uid": "1708559167615452",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1708559167615452",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "4670666036535216",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "JP",
+  "uid": "29314219578235946",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "29314219578235946",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1881224579915247",
+  "flag": "taxonomy_break",
+  "detail": "Non-standard token in campaign naming (contains '/')"
+ },
+ {
+  "market": "JP",
+  "uid": "1157287063500619",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1157287063500619",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1728363135956720",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "29285946871090867",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "29285946871090867",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "2146612565951204",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1121042230806077",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1417064249923210",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1074275655394627",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1102984799481836",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1633741035217155",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1026533773791267",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1580016153344427",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1683084703235190",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1683084703235190",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "2763567317392146",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "2763567317392146",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1437209841724619",
+  "flag": "market_spillover",
+  "detail": "Campaign named for 'us' is delivering in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1437209841724619",
+  "flag": "not_localized",
+  "detail": "Copy language 'en' in JP"
+ },
+ {
+  "market": "JP",
+  "uid": "1786805005707170",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1786805005707170",
+  "flag": "unlocalized_destination",
+  "detail": "Destination openai.com/contact-sales/ has no ja-JP path"
+ },
+ {
+  "market": "JP",
+  "uid": "1786805005707170",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "JP",
+  "uid": "1696089135470740",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1696089135470740",
+  "flag": "unlocalized_destination",
+  "detail": "Destination openai.com/contact-sales/ has no ja-JP path"
+ },
+ {
+  "market": "JP",
+  "uid": "1696089135470740",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "JP",
+  "uid": "1629459255308692",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1629459255308692",
+  "flag": "unlocalized_destination",
+  "detail": "Destination openai.com/contact-sales/ has no ja-JP path"
+ },
+ {
+  "market": "JP",
+  "uid": "1629459255308692",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "JP",
+  "uid": "1468098381386394",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1468098381386394",
+  "flag": "unlocalized_destination",
+  "detail": "Destination openai.com/contact-sales/ has no ja-JP path"
+ },
+ {
+  "market": "JP",
+  "uid": "1468098381386394",
+  "flag": "cta_mismatch",
+  "detail": "CTA 'Sign Up' leads to a contact-sales form"
+ },
+ {
+  "market": "JP",
+  "uid": "1855808465428004",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1649205270319895",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "JP",
+  "uid": "1051655194560187",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1098521139559391",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1708559167615452",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2334573937297504",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "29314219578235946",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1133557409122501",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1826503668714839",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1157287063500619",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1814650246414179",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "29285946871090867",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1851208729658278",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1853905442541487",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1463647869252764",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "2488097068384271",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1865976747731044",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1596451002277766",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1857763538589100",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ },
+ {
+  "market": "US",
+  "uid": "1486496873397495",
+  "flag": "no_utm",
+  "detail": "No utm_campaign on the destination URL"
+ }
+]

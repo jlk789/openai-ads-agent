@@ -1,0 +1,16 @@
+{
+ "run": "openai-2026-12-01",
+ "brand": "openai",
+ "data": "data/openai/2026-12-01",
+ "prompt": "v2",
+ "model": "gpt-5.4-mini-2026-03-17",
+ "escalate": "gpt-5.5",
+ "threshold": 0.6,
+ "n": 130,
+ "errors": 0,
+ "escalated": 17,
+ "needs_human": 8,
+ "tokens_in": 183234,
+ "tokens_out": 20467,
+ "seconds": 39.1
+}

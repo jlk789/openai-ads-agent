@@ -1,0 +1,406 @@
+{
+ "openai": {
+  "data": "data/openai/2026-12-01",
+  "run": "openai-2026-12-01",
+  "all": {
+   "rows": 150,
+   "unique_ads": 130,
+   "landing": {
+    "app_store": 14,
+    "product_with_prompt": 28,
+    "product": 71,
+    "brand_site": 37
+   },
+   "with_prompt_link": 0.187,
+   "with_utm_campaign": 0.28,
+   "copyless": 0.0,
+   "funnel": {
+    "conversion": 0.533,
+    "consideration": 0.273,
+    "awareness": 0.193
+   },
+   "creative_type": {
+    "product_message": 0.767,
+    "creator_partnership": 0.127,
+    "brand_campaign": 0.033,
+    "customer_story": 0.073
+   },
+   "product": {
+    "images": 39,
+    "general": 33,
+    "ads_platform": 6,
+    "paid_plan": 13,
+    "business": 25,
+    "enterprise": 14,
+    "work": 8,
+    "voice": 3,
+    "teens": 7,
+    "api_models": 2
+   },
+   "local_language_in_DE_BR_JP": 0.787
+  },
+  "markets": {
+   "US": {
+    "rows": 25,
+    "unique_ads": 25,
+    "landing": {
+     "product_with_prompt": 8,
+     "product": 11,
+     "app_store": 1,
+     "brand_site": 5
+    },
+    "with_prompt_link": 0.32,
+    "with_utm_campaign": 0.32,
+    "copyless": 0.0,
+    "funnel": {
+     "consideration": 0.36,
+     "awareness": 0.52,
+     "conversion": 0.12
+    },
+    "creative_type": {
+     "creator_partnership": 0.2,
+     "product_message": 0.52,
+     "brand_campaign": 0.04,
+     "customer_story": 0.24
+    },
+    "product": {
+     "general": 12,
+     "images": 8,
+     "paid_plan": 2,
+     "teens": 3
+    },
+    "local_language_in_DE_BR_JP": null
+   },
+   "GB": {
+    "rows": 25,
+    "unique_ads": 25,
+    "landing": {
+     "product_with_prompt": 3,
+     "brand_site": 8,
+     "product": 14
+    },
+    "with_prompt_link": 0.12,
+    "with_utm_campaign": 0.44,
+    "copyless": 0.0,
+    "funnel": {
+     "consideration": 0.4,
+     "awareness": 0.08,
+     "conversion": 0.52
+    },
+    "creative_type": {
+     "product_message": 0.8,
+     "creator_partnership": 0.2
+    },
+    "product": {
+     "images": 4,
+     "work": 5,
+     "general": 3,
+     "voice": 2,
+     "ads_platform": 1,
+     "teens": 1,
+     "business": 7,
+     "enterprise": 2
+    },
+    "local_language_in_DE_BR_JP": null
+   },
+   "DE": {
+    "rows": 25,
+    "unique_ads": 25,
+    "landing": {
+     "brand_site": 7,
+     "product_with_prompt": 2,
+     "product": 16
+    },
+    "with_prompt_link": 0.08,
+    "with_utm_campaign": 0.44,
+    "copyless": 0.0,
+    "funnel": {
+     "consideration": 0.48,
+     "awareness": 0.04,
+     "conversion": 0.48
+    },
+    "creative_type": {
+     "product_message": 0.72,
+     "creator_partnership": 0.2,
+     "customer_story": 0.04,
+     "brand_campaign": 0.04
+    },
+    "product": {
+     "work": 3,
+     "images": 2,
+     "general": 7,
+     "voice": 1,
+     "ads_platform": 2,
+     "enterprise": 2,
+     "business": 8
+    },
+    "local_language_in_DE_BR_JP": 0.92
+   },
+   "BR": {
+    "rows": 25,
+    "unique_ads": 25,
+    "landing": {
+     "app_store": 4,
+     "product_with_prompt": 4,
+     "product": 13,
+     "brand_site": 4
+    },
+    "with_prompt_link": 0.16,
+    "with_utm_campaign": 0.04,
+    "copyless": 0.0,
+    "funnel": {
+     "conversion": 0.72,
+     "consideration": 0.16,
+     "awareness": 0.12
+    },
+    "creative_type": {
+     "product_message": 0.88,
+     "creator_partnership": 0.04,
+     "brand_campaign": 0.04,
+     "customer_story": 0.04
+    },
+    "product": {
+     "images": 7,
+     "general": 4,
+     "ads_platform": 2,
+     "paid_plan": 3,
+     "business": 8,
+     "enterprise": 1
+    },
+    "local_language_in_DE_BR_JP": 0.72
+   },
+   "IN": {
+    "rows": 25,
+    "unique_ads": 25,
+    "landing": {
+     "app_store": 5,
+     "product": 7,
+     "product_with_prompt": 7,
+     "brand_site": 6
+    },
+    "with_prompt_link": 0.28,
+    "with_utm_campaign": 0.24,
+    "copyless": 0.0,
+    "funnel": {
+     "conversion": 0.72,
+     "consideration": 0.08,
+     "awareness": 0.2
+    },
+    "creative_type": {
+     "product_message": 0.84,
+     "creator_partnership": 0.08,
+     "customer_story": 0.08
+    },
+    "product": {
+     "images": 10,
+     "paid_plan": 4,
+     "general": 4,
+     "teens": 2,
+     "api_models": 1,
+     "enterprise": 4
+    },
+    "local_language_in_DE_BR_JP": null
+   },
+   "JP": {
+    "rows": 25,
+    "unique_ads": 25,
+    "landing": {
+     "product_with_prompt": 4,
+     "product": 10,
+     "app_store": 4,
+     "brand_site": 7
+    },
+    "with_prompt_link": 0.16,
+    "with_utm_campaign": 0.2,
+    "copyless": 0.0,
+    "funnel": {
+     "consideration": 0.16,
+     "awareness": 0.2,
+     "conversion": 0.64
+    },
+    "creative_type": {
+     "product_message": 0.84,
+     "brand_campaign": 0.08,
+     "creator_partnership": 0.04,
+     "customer_story": 0.04
+    },
+    "product": {
+     "images": 8,
+     "general": 3,
+     "paid_plan": 4,
+     "ads_platform": 1,
+     "teens": 1,
+     "api_models": 1,
+     "enterprise": 5,
+     "business": 2
+    },
+    "local_language_in_DE_BR_JP": 0.72
+   }
+  }
+ },
+ "anthropic": {
+  "data": "data/anthropic/2026-12-01",
+  "run": "anthropic-2026-12-01",
+  "all": {
+   "rows": 56,
+   "unique_ads": 49,
+   "landing": {
+    "brand_site": 54,
+    "off_site": 2
+   },
+   "with_prompt_link": 0.0,
+   "with_utm_campaign": 0.0,
+   "copyless": 0.607,
+   "funnel": {
+    "awareness": 0.571,
+    "conversion": 0.393,
+    "consideration": 0.036
+   },
+   "creative_type": {
+    "customer_story": 0.536,
+    "brand_campaign": 0.054,
+    "product_message": 0.375,
+    "creator_partnership": 0.036
+   },
+   "product": {
+    "general": 35,
+    "team": 12,
+    "code": 7,
+    "policy": 2
+   },
+   "local_language_in_DE_BR_JP": 0.0
+  },
+  "markets": {
+   "US": {
+    "rows": 25,
+    "unique_ads": 25,
+    "landing": {
+     "brand_site": 23,
+     "off_site": 2
+    },
+    "with_prompt_link": 0.0,
+    "with_utm_campaign": 0.0,
+    "copyless": 0.56,
+    "funnel": {
+     "awareness": 0.6,
+     "conversion": 0.36,
+     "consideration": 0.04
+    },
+    "creative_type": {
+     "customer_story": 0.52,
+     "brand_campaign": 0.08,
+     "product_message": 0.4
+    },
+    "product": {
+     "general": 13,
+     "policy": 2,
+     "team": 4,
+     "code": 6
+    },
+    "local_language_in_DE_BR_JP": null
+   },
+   "GB": {
+    "rows": 15,
+    "unique_ads": 15,
+    "landing": {
+     "brand_site": 15
+    },
+    "with_prompt_link": 0.0,
+    "with_utm_campaign": 0.0,
+    "copyless": 0.533,
+    "funnel": {
+     "awareness": 0.4,
+     "conversion": 0.533,
+     "consideration": 0.067
+    },
+    "creative_type": {
+     "customer_story": 0.4,
+     "brand_campaign": 0.067,
+     "product_message": 0.4,
+     "creator_partnership": 0.133
+    },
+    "product": {
+     "general": 11,
+     "team": 4
+    },
+    "local_language_in_DE_BR_JP": null
+   },
+   "DE": {
+    "rows": 0,
+    "unique_ads": 0,
+    "landing": {},
+    "with_prompt_link": null,
+    "with_utm_campaign": null,
+    "copyless": null,
+    "funnel": {},
+    "creative_type": {},
+    "product": {},
+    "local_language_in_DE_BR_JP": null
+   },
+   "BR": {
+    "rows": 1,
+    "unique_ads": 1,
+    "landing": {
+     "brand_site": 1
+    },
+    "with_prompt_link": 0.0,
+    "with_utm_campaign": 0.0,
+    "copyless": 0.0,
+    "funnel": {
+     "awareness": 1.0
+    },
+    "creative_type": {
+     "customer_story": 1.0
+    },
+    "product": {
+     "general": 1
+    },
+    "local_language_in_DE_BR_JP": 0.0
+   },
+   "IN": {
+    "rows": 11,
+    "unique_ads": 11,
+    "landing": {
+     "brand_site": 11
+    },
+    "with_prompt_link": 0.0,
+    "with_utm_campaign": 0.0,
+    "copyless": 0.818,
+    "funnel": {
+     "conversion": 0.455,
+     "awareness": 0.545
+    },
+    "creative_type": {
+     "product_message": 0.455,
+     "customer_story": 0.545
+    },
+    "product": {
+     "team": 4,
+     "general": 6,
+     "code": 1
+    },
+    "local_language_in_DE_BR_JP": null
+   },
+   "JP": {
+    "rows": 4,
+    "unique_ads": 4,
+    "landing": {
+     "brand_site": 4
+    },
+    "with_prompt_link": 0.0,
+    "with_utm_campaign": 0.0,
+    "copyless": 0.75,
+    "funnel": {
+     "awareness": 1.0
+    },
+    "creative_type": {
+     "customer_story": 1.0
+    },
+    "product": {
+     "general": 4
+    },
+    "local_language_in_DE_BR_JP": 0.0
+   }
+  }
+ }
+}

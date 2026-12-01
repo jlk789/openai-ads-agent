@@ -1,0 +1,16 @@
+{
+ "run": "anthropic-2026-12-01",
+ "reference": "eval/anthropic/reference.jsonl",
+ "reference_size": 49,
+ "n": 49,
+ "field_accuracy": {
+  "product": 0.837,
+  "audience": 0.959,
+  "funnel": 0.98,
+  "offer": 0.98,
+  "creative_type": 0.959,
+  "language": 1.0
+ },
+ "all_fields_correct": 0.755,
+ "disagreements": 14
+}

@@ -1,0 +1,16 @@
+{
+ "run": "openai-2026-12-01",
+ "reference": "eval/reference.jsonl",
+ "reference_size": 53,
+ "n": 46,
+ "field_accuracy": {
+  "product": 1.0,
+  "audience": 0.978,
+  "funnel": 0.957,
+  "offer": 1.0,
+  "creative_type": 0.957,
+  "language": 1.0
+ },
+ "all_fields_correct": 0.913,
+ "disagreements": 5
+}

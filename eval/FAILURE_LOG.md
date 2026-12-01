@@ -47,3 +47,13 @@ Same prompt and model, same 53 ads: 90.6% (v2 run) and 86.8% (full run). Two ads
 - 6 creator boosts sit in consideration campaigns but read as storytelling (DE "evergreen", GB "grannies", US "reputation").
 - 1 US customer story (Fernando Mendoza) in an awareness campaign read as consideration; 1 BR creator (Roberta Miranda).
 These are the rows a person should look at: either the label is wrong, or the creative isn't doing the job its campaign was bought for.
+
+## Rerun, 1 December 2026 (OpenAI)
+
+New collection of the same six markets (`data/openai/2026-12-01`, procedure in `collect/README.md`), labelled with the unchanged prompt v2 and label set. 130 unique ads, 0 errors, 17 escalated, 8 to the human queue.
+
+- **Score.** 46 of the 53 reference ads were still in the top 25 of their market and were scored: 91.3% with all six fields right (product 100%, audience 97.8%, funnel 95.7%, offer 100%, creative type 95.7%, language 100%). That sits inside the spread of the 23 November runs (90.6% and 86.8%), so the method held on new data; it is not evidence of improvement.
+- **Five disagreements, all on the boundaries already logged.** Two creator workflow stories labelled awareness where the reference says consideration (rule 3's edge); two first-person creator stories labelled customer_story where the reference says creator_partnership; one small-business story labelled business_buyer where the reference says worker. No new error type.
+- **The escalation model is now recorded per call.** `gpt-5.5` resolved to `gpt-5.5-2026-04-23`. The 23 November runs did not record which snapshot answered.
+- **Collection change.** Ad text is capped at 300 characters with the button always kept, so the truncation escalation that fired on 23 November did not fire here. See `collect/README.md`.
+

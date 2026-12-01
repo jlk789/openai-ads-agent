@@ -1,0 +1,16 @@
+{
+ "run": "anthropic-2026-12-01",
+ "brand": "anthropic",
+ "data": "data/anthropic/2026-12-01",
+ "prompt": "v2",
+ "model": "gpt-5.4-mini-2026-03-17",
+ "escalate": "gpt-5.5",
+ "threshold": 0.6,
+ "n": 49,
+ "errors": 0,
+ "escalated": 0,
+ "needs_human": 0,
+ "tokens_in": 59093,
+ "tokens_out": 6880,
+ "seconds": 13.3
+}

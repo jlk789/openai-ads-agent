@@ -1,0 +1,197 @@
+{
+ "US": {
+  "product": {
+   "general": 13,
+   "policy": 2,
+   "team": 4,
+   "code": 6
+  },
+  "audience": {
+   "worker": 1,
+   "business_buyer": 16,
+   "consumer": 2,
+   "developers": 6
+  },
+  "funnel": {
+   "awareness": 15,
+   "conversion": 9,
+   "consideration": 1
+  },
+  "offer": {
+   "none": 25
+  },
+  "creative_type": {
+   "customer_story": 13,
+   "brand_campaign": 2,
+   "product_message": 10
+  },
+  "language": {
+   "en": 25
+  },
+  "dest": {
+   "web": 25
+  },
+  "tracking": {
+   "no_utm": 25
+  },
+  "landing": {
+   "brand_site": 23,
+   "off_site": 2
+  },
+  "flags": {
+   "no_utm": 25
+  }
+ },
+ "GB": {
+  "product": {
+   "general": 11,
+   "team": 4
+  },
+  "audience": {
+   "business_buyer": 10,
+   "consumer": 3,
+   "worker": 2
+  },
+  "funnel": {
+   "awareness": 6,
+   "conversion": 8,
+   "consideration": 1
+  },
+  "offer": {
+   "none": 15
+  },
+  "creative_type": {
+   "customer_story": 6,
+   "brand_campaign": 1,
+   "product_message": 6,
+   "creator_partnership": 2
+  },
+  "language": {
+   "en": 15
+  },
+  "dest": {
+   "web": 15
+  },
+  "tracking": {
+   "no_utm": 15
+  },
+  "landing": {
+   "brand_site": 15
+  },
+  "flags": {
+   "no_utm": 15
+  }
+ },
+ "DE": {},
+ "BR": {
+  "product": {
+   "general": 1
+  },
+  "audience": {
+   "business_buyer": 1
+  },
+  "funnel": {
+   "awareness": 1
+  },
+  "offer": {
+   "none": 1
+  },
+  "creative_type": {
+   "customer_story": 1
+  },
+  "language": {
+   "en": 1
+  },
+  "dest": {
+   "web": 1
+  },
+  "tracking": {
+   "no_utm": 1
+  },
+  "landing": {
+   "brand_site": 1
+  },
+  "flags": {
+   "no_utm": 1,
+   "not_localized": 1
+  }
+ },
+ "IN": {
+  "product": {
+   "team": 4,
+   "general": 6,
+   "code": 1
+  },
+  "audience": {
+   "business_buyer": 10,
+   "developers": 1
+  },
+  "funnel": {
+   "conversion": 5,
+   "awareness": 6
+  },
+  "offer": {
+   "none": 11
+  },
+  "creative_type": {
+   "product_message": 5,
+   "customer_story": 6
+  },
+  "language": {
+   "en": 11
+  },
+  "dest": {
+   "web": 11
+  },
+  "tracking": {
+   "no_utm": 11
+  },
+  "landing": {
+   "brand_site": 11
+  },
+  "flags": {
+   "no_utm": 11
+  }
+ },
+ "JP": {
+  "product": {
+   "general": 4
+  },
+  "audience": {
+   "business_buyer": 4
+  },
+  "funnel": {
+   "awareness": 4
+  },
+  "offer": {
+   "none": 4
+  },
+  "creative_type": {
+   "customer_story": 4
+  },
+  "language": {
+   "en": 4
+  },
+  "dest": {
+   "web": 4
+  },
+  "tracking": {
+   "no_utm": 4
+  },
+  "landing": {
+   "brand_site": 4
+  },
+  "flags": {
+   "no_utm": 4,
+   "not_localized": 4
+  }
+ },
+ "_rows": {
+  "US": 25,
+  "GB": 15,
+  "DE": 0,
+  "BR": 1,
+  "IN": 11,
+  "JP": 4
+ }
+}
