@@ -16,3 +16,7 @@ Allowed values:
 | offer | none, free, trial, price, ad_credits, contact_sales |
 | creative_type | creator_partnership, customer_story, product_message, brand_campaign |
 | language | en, de, pt, hi, hi-Latn, ja, es, mixed |
+
+## What was actually used
+
+The labels for the 1 December run were filled in a Claude Sheets artifact rather than this CSV and exported to `reference.jsonl`; each row's `labelled_by` says who set it. Eight product labels were corrected after the run against rule 5 of the prompt; they are listed in `reference_changes.json` and explained in `eval/FAILURE_LOG.md`.

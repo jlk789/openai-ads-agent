@@ -57,3 +57,25 @@ New collection of the same six markets (`data/openai/2026-12-01`, procedure in `
 - **The escalation model is now recorded per call.** `gpt-5.5` resolved to `gpt-5.5-2026-04-23`. The 23 November runs did not record which snapshot answered.
 - **Collection change.** Ad text is capped at 300 characters with the button always kept, so the truncation escalation that fired on 23 November did not fire here. See `collect/README.md`.
 
+
+## Claude, 1 December 2026 (Anthropic)
+
+Anthropic's Claude and Anthropic pages, collected the same day by the same procedure (`data/anthropic/2026-12-01`), labelled with `agent/prompts/anthropic/v2.md`: the OpenAI v2 prompt with Claude's product list (`agent/taxonomy_anthropic.py`) and Claude examples. 49 unique ads, 0 errors, 0 escalated, 0 to the human queue: Anthropic's links carry no campaign names, so the objective check has nothing to compare against, and no ad text was truncated.
+
+**Reference set** (`eval/anthropic/reference.jsonl`, 49 ads). Who labelled each row is in its `labelled_by` field: 4 by JK; 6 with product and audience by JK and the rest drafted by Claude; 39 drafted by Claude and not checked by JK. Claude is a different model from the one being graded, but 39 of 49 labels are one model grading another, not a person grading a model. Read the score with that in mind until JK has checked them.
+
+**Text in the creative.** 28 of the 49 ads have no copy of their own. The words inside their image, or the first frame of their video, were transcribed by hand (`data/anthropic/2026-12-01/creative_text.json`) and given to the agent as `text_in_creative`. The agent never saw an image.
+
+| Run | Reference | All fields right | Product | Audience | Funnel | Offer | Creative | Language |
+|---|---|---|---|---|---|---|---|---|
+| anthropic-2026-12-01 | as labelled | 75.5% | 83.7% | 95.9% | 98.0% | 98.0% | 95.9% | 100% |
+| anthropic-2026-12-01 | corrected (below) | 89.8% | 100% | 95.9% | 98.0% | 98.0% | 95.9% | 100% |
+
+**Reference errors: 8 product labels, agent right.** The reference said product `code` on six Stripe customer-story ads ("Stripe counts on Claude for code that’s not allowed to fail", linking to /customers) and on two "build it with Claude" ads linking to /product/overview. Rule 5, written before the run, says `code` only when the ad names Claude Code or links to a Claude Code page. None of the eight does, and the agent said `general` on all eight. JK set five of these labels and Claude's drafts copied the call on the other three. Corrected to `general` after seeing the agent's output, as the two OpenAI reference errors were; logged in `eval/anthropic/reference_changes.json`. The ambiguity is real: "what the ad sells" and "what the ad is about" give different answers on a customer story whose evidence is code. Rule 5 picks the first.
+
+**Six disagreements left, on five ads:**
+- Offer on a Team plan "Sign Up" ad: reference `trial` (JK), agent `none`. The ad's words, as transcribed, name no trial, and rule 1 says offer comes from the words. Open.
+- The Tony the Rigatoni ad (built with Claude Opus 5.5 and Claude Design): audience `worker` vs `consumer`, creative `product_message` vs `brand_campaign`. A judgment call either way.
+- A post explaining Claude's model classes ("What the hell are Fable, Opus, Sonnet, and Haiku?"): creative `creator_partnership` (unchecked Claude draft) vs `product_message`. Open until JK checks the reference row.
+- A Claude Code ad with a "Download" button: funnel `conversion` vs `consideration`. Agent error: the funnel definition counts an explicit ask to install as conversion.
+- Arkana Labs customer story: audience `business_buyer` (unchecked Claude draft) vs `worker`. The same boundary as on the OpenAI rerun.

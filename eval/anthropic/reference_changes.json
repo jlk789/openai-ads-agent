@@ -1,0 +1,74 @@
+[
+ {
+  "uid": "1486952900022616",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "Stripe customer story: 'code that’s not allowed to fail' is the evidence, not the product. Names neither Claude Code nor a Claude Code page; links to /customers. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "JK",
+  "found_in": "anthropic-2026-12-01"
+ },
+ {
+  "uid": "1494533669189193",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "Stripe customer story: 'code that’s not allowed to fail' is the evidence, not the product. Names neither Claude Code nor a Claude Code page; links to /customers. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "JK (product, audience); Claude draft (rest), not checked",
+  "found_in": "anthropic-2026-12-01"
+ },
+ {
+  "uid": "1566514075516987",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "Pitches Claude for building an idea end to end; names neither Claude Code nor a Claude Code page, and links to /product/overview. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "JK (product, audience); Claude draft (rest), not checked",
+  "found_in": "anthropic-2026-12-01"
+ },
+ {
+  "uid": "1572137771345552",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "Stripe customer story: 'code that’s not allowed to fail' is the evidence, not the product. Names neither Claude Code nor a Claude Code page; links to /customers. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "JK (product, audience); Claude draft (rest), not checked",
+  "found_in": "anthropic-2026-12-01"
+ },
+ {
+  "uid": "1829627434819554",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "An app built with Claude Opus 5.5 and Claude Design; names neither Claude Code nor a Claude Code page, and links to /product/overview. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "JK (product, audience); Claude draft (rest), not checked",
+  "found_in": "anthropic-2026-12-01"
+ },
+ {
+  "uid": "2029129814427330",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "Stripe customer story: 'code that’s not allowed to fail' is the evidence, not the product. Names neither Claude Code nor a Claude Code page; links to /customers. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "Claude draft, not checked by JK",
+  "found_in": "anthropic-2026-12-01"
+ },
+ {
+  "uid": "3380425528811432",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "Stripe customer story: 'code that’s not allowed to fail' is the evidence, not the product. Names neither Claude Code nor a Claude Code page; links to /customers. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "Claude draft, not checked by JK",
+  "found_in": "anthropic-2026-12-01"
+ },
+ {
+  "uid": "1866234577719430",
+  "field": "product",
+  "from": "code",
+  "to": "general",
+  "why": "Stripe customer story: 'code that’s not allowed to fail' is the evidence, not the product. Names neither Claude Code nor a Claude Code page; links to /customers. Rule 5 (written before the run) makes it general. Agent was right.",
+  "set_by": "Claude draft, not checked by JK",
+  "found_in": "anthropic-2026-12-01"
+ }
+]
