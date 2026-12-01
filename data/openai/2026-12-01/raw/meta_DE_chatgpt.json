@@ -1,0 +1,297 @@
+{
+"market": "DE",
+"page": "ChatGPT",
+"page_id": "616148004918000",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~110",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=616148004918000",
+"cards_loaded": 30,
+"ads": [
+{
+"id": "1839688164147540",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:30",
+"imgs": 1,
+"text": "Mit ChatGPT Work machst du aus Entwürfen fertige Ergebnisse zum Teilen. | Bring Aufgaben zu Ende | Aufgaben einfach erledigen | Learn More",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/de-DE/chatgpt-work/",
+"camp": "07597607_de_b2b_knowledge_worker_awa_26q4_knowledge_workers_sustain_na_soc_met_reach_07597801",
+"cont": "07597607_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_vid_2p_knowledge_workers_pr_sustain_07598255",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "29314219578235946",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1324704423041507",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:30",
+"imgs": 1,
+"text": "Mit ChatGPT Work machst du aus Projektinfos eine Website für dein Team. | Bau eine Website fürs Team | Alle Infos auf einen Blick | Learn More",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/de-DE/chatgpt-work/",
+"camp": "07597607_de_b2b_knowledge_worker_awa_26q4_knowledge_workers_sustain_na_soc_met_reach_07597801",
+"cont": "07597607_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_vid_2p_knowledge_workers_pr_sustain_07598255",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1492998597221362",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:10",
+"imgs": 1,
+"text": "Sag ChatGPT Work, was ansteht - und plane und erledige deine Aufgaben. | Erledige Arbeit unterwegs | Den ganzen Tag dranbleiben | Learn More",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/de-DE/chatgpt-work/",
+"camp": "07597607_de_b2b_knowledge_worker_awa_26q4_knowledge_workers_sustain_na_soc_met_reach_07597801",
+"cont": "07597607_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_vid_2p_knowledge_workers_pr_sustain_07598255",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1450487590394484",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "twobirdsexploring with ChatGPT",
+"video": "2:09",
+"imgs": 1,
+"text": "Werbung | Baby Prep: Waffeln fürs Wochenbett und endlich mehr Überblick. 🧇🤍 | �Babysachen sortiert, Kliniktasche angefangen, Essen vorgekocht… und trotzdem die Frage: Was ist eigentlich schon erledigt und was fehlt noch? 😅�Während mein Waffelteig quillt, gehe ich mit @chatgpt per Vo | See details",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1443886400552665",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "listenwissen.de with ChatGPT",
+"video": "1:22",
+"imgs": 1,
+"text": "Anzeige I Die Einkaufsplanung hat mich lange Zeit ehrlich gesagt richtig genervt, weil wir sie irgendwie nicht richtig im Griff hatten. | Ich habe mir vor ein paar Wochen aber einen Workflow gebaut, der extrem zeitsparend ist und alles berücksichtigt, was man so braucht. Ich würde ihn e | Learn more",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1124755526955742",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "Alittlebigchaos with ChatGPT",
+"video": "0:56",
+"imgs": 1,
+"text": "Anzeige - Es wird ernst, Leute. Wir ziehen um. Mich hat eine Freundin letztens gefragt ob ich mich freue und JA, ich freu mich wahnsinnig, aber vor dem Umzug gibt es einfach noch so so viel zu tun, dass mein Kopf aktuell einfach nur voll ist. Ich bin ehrlich gesagtt absolut erleichtert, | Learn more",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1541405141372383",
+"start": "Nov 23, 2026",
+"multi": false,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:14",
+"imgs": 1,
+"text": "Einfach drauflosreden und Dinge erledigen lassen. Finde heraus, was ChatGPT Voice für dich übernehmen kann. | CHATGPT.COM | Gesagt, erledigt | Entdecke ChatGPT Voice | Learn more",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/features/voice/",
+"camp": "07603452_de_brd_super_app_awa_26q4_super_app_na_soc_met_reach_07603508",
+"cont": "07603452_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_superapp_pr_na_07603773",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1670840787903557",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1130236586287774",
+"start": "Nov 23, 2026",
+"multi": false,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:15",
+"imgs": 1,
+"text": "Spontane Absage? Mit ChatGPT bleibst du im Zeitplan – und im Budget | CHATGPT.COM | Eine Baustelle weniger | Entdecke ChatGPT | See details",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/features/voice/",
+"camp": "07603452_de_brd_super_app_awa_26q4_super_app_na_soc_met_reach_07603508",
+"cont": "07603452_interest_soc_met_met_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_superapp_pr_na_07603773",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1340520488113390",
+"start": "Nov 18, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Pack ChatGPT Ads in deinen Weihnachts-Marketingplan. Investiere 500 € und sicher dir 500 € Werbeguthaben. Es gelten AGB. | ChatGPT Ads testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "ads.openai.com",
+"path": "/de-DE/holiday",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1811333166746340",
+"start": "Nov 12, 2026",
+"multi": false,
+"nads": null,
+"adv": "waltraudbraeuss with ChatGPT",
+"video": "1:03",
+"imgs": 1,
+"text": "Anzeige | Oma möchte ihren Garten herbstlich gestalten und Enkel Felix zeigt ihr, wie @chatgpt ihr dabei helfen kann. 🍂 Gemeinsam sammeln wir Ideen und planen einen gemütlichen Herbstgarten, in dem man die goldene Jahreszeit so richtig genießen kann. ❤️ #ChatGPT_Partner | CHATGPT.COM | | Learn more",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07605633_de_b2c_boosting_cns_26q4_grannies_b2cgrannies_soc_met_grannies_07605772",
+"cont": "07605633_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_grannies_07620365",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1780478659844227",
+"start": "Nov 11, 2026",
+"multi": false,
+"nads": null,
+"adv": "ByChanny with ChatGPT",
+"video": "1:01",
+"imgs": 0,
+"text": "Anzeige Seit Wilma da ist gibt’s hier überdurchschnittliches Chaos und ihr kennt mich 🌝: ich kann mich bei Unordnung einfach nicht konzentrieren und außerdem wollen wir es doch cozy haben für die Jahreszeiten die jetzt kommen, also habe ich zusammen mit @chatgpt einen Putzplan für die | Learn more",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1773241677096417",
+"start": "Nov 17, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Entdecke einen neuen Weg, dein Business wachsen zu lassen – mit ChatGPT Ads | Jetzt auf ChatGPT werben | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "ads.openai.com",
+"path": "/de-DE",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "984910584266225",
+"start": "Nov 17, 2026",
+"multi": false,
+"nads": null,
+"adv": "Dat Lawn Guy with ChatGPT",
+"video": "1:39",
+"imgs": 1,
+"text": "Anzeige | Ich glaube, der interessante Teil an KI ist nicht, dass sie Antworten kennt. Sondern dass sie Kontext behalten und mit mir gemeinsam an einer Sache arbeiten kann. | Je mehr ich über meine Fläche dokumentiere, desto weniger muss ich bei jeder neuen Frage wieder bei null anfange | Learn more",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/download",
+"camp": "07607542_de_b2c_boosting_cns_26q4_evergreen_nimbus_b2cevergreen_soc_met_evergreen_07607551",
+"cont": "07607542_interest_soc_met_ins_rch_auc_dcp_26q4_mlti_a18pl_nu_mlt_2p_b2c_boosting_pr_nimbus/evergreen_07620350",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+}
+]
+}

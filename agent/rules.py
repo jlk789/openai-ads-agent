@@ -4,7 +4,6 @@ import re
 AGE = re.compile(r"^a(\d{2})(\d{2}|pl)$")
 PERIOD = re.compile(r"^(2\d{3}|\d{2}q\d|\d{2}\dh)$")   # 2026, 26q4, 262h
 MARKET_LANG = {"US": {"en"}, "GB": {"en"}, "DE": {"de"}, "BR": {"pt"}, "IN": {"en", "hi", "hi-Latn"}, "JP": {"ja"}}
-LOCALE_PATH = {"DE": "de-DE", "BR": "pt-BR", "JP": "ja-JP"}
 
 def parse_campaign(c):
     """07323169_us_rpt_oai_awa_262h_youth_safety_na_soc_met_reach_07338528"""
@@ -38,12 +37,18 @@ def parse_content(c):
     out["malformed"] = [x for x in t if "/" in x]
     return out
 
-def checks(row, lang=None):
-    """Flags for one market x ad row. lang comes from the tagger."""
+def checks(row, lang=None, brand="openai"):
+    """Flags for one market x ad row. lang comes from the tagger. Campaign-name and locale-path
+    checks only run for brands whose convention is known (agent/brands.py)."""
+    from brands import BRANDS
+    B = BRANDS[brand]
     L, m, f = row.get("link") or {}, row["market"], []
-    camp, cont = parse_campaign(L.get("camp")), parse_content(L.get("cont"))
+    named = B["campaign_naming"]
+    camp = parse_campaign(L.get("camp")) if named else None
+    cont = parse_content(L.get("cont")) if named else None
+    if not named and not L.get("camp"): f.append(("no_utm", "No utm_campaign on the destination URL"))
     keys = [k for k in (L.get("keys") or "").split(",") if k]
-    if not camp: f.append(("no_utm", "No utm_campaign on the destination URL"))
+    if named and not camp: f.append(("no_utm", "No utm_campaign on the destination URL"))
     if camp and camp["market"] not in (m.lower(), {"GB": "uk"}.get(m, "")):
         f.append(("market_spillover", f"Campaign named for '{camp['market']}' is delivering in {m}"))
     if camp and camp["malformed"] or cont and cont.get("malformed"):
@@ -54,8 +59,9 @@ def checks(row, lang=None):
         f.append(("not_localized", f"Copy language '{lang}' in {m}"))
     path = L.get("path", "")
     # Only pages that exist in a localized version elsewhere in this same account (business, work, contact-sales).
-    if m in LOCALE_PATH and re.match(r"^/(business|contact-sales|chatgpt-work|work)/", path):
-        f.append(("unlocalized_destination", f"Destination {L.get('host')}{path} has no {LOCALE_PATH[m]} path"))
+    lp = B["locale_paths"]
+    if m in lp and re.match(r"^/(business|contact-sales|chatgpt-work|work)/", path):
+        f.append(("unlocalized_destination", f"Destination {L.get('host')}{path} has no {lp[m]} path"))
     cta = row.get("text", "").rsplit("|", 1)[-1].strip().lower()
     if "contact-sales" in path and cta in ("sign up",):
         f.append(("cta_mismatch", "CTA 'Sign Up' leads to a contact-sales form"))

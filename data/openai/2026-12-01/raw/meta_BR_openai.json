@@ -1,0 +1,202 @@
+{
+"market": "BR",
+"page": "OpenAI",
+"page_id": "434609730060978",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~27",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=434609730060978",
+"cards_loaded": 27,
+"ads": [
+{
+"id": "1468712415071401",
+"start": "Sep 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:30",
+"imgs": 1,
+"text": "Two blind brothers use ChatGPT to navigate life, run their nonprofit, and expand what’s possible for the blind community. | How ChatGPT helps two blind brothers navigate life and work | How Bradford and Bryan Manning use ChatGPT to navigate vision loss, grow Two Blind Brothers, and supp | Learn More",
+"text_truncated": true,
+"link": {
+"host": "openai.com",
+"path": "/index/two-blind-brothers/",
+"camp": "07319385_us_rpt_oai_awa_262h_stories_t1_na_soc_met_tier_1_user_stories_07351887",
+"cont": "07319385_tier_1_user_stories_soc_met_met_cpm_auc_cpm_262h_mlti_a1854_nu_vid_nu_tier_1_pr_na_07351888",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1476877724365453",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Transforme a forma como sua equipe trabalha e entrega resultados com o ChatGPT Business | Teste o ChatGPT Business | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1068030726305942",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Alcance um novo patamar de produtividade com o ChatGPT Enterprise | Teste o ChatGPT Enterprise | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1866119834543460",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Alcance um novo patamar de produtividade com o ChatGPT Business | Teste o ChatGPT Business | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1101061176295338",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Apoie os objetivos mais ambiciosos da sua equipe com o ChatGPT Business | Teste o ChatGPT Business | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "4784587225198834",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Alcance um novo patamar de produtividade com o ChatGPT Business | Teste o ChatGPT Business | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1127153013289935",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Com todo o contexto da empresa, o ChatGPT pode ajudar as equipes a tomar decisões melhores e fazer mais. | Teste o ChatGPT Business já | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1675061570640647",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Gerencie permissões, configurações do espaço de trabalho e dados da empresa com confiança. | Teste o ChatGPT Business já | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1671911327673379",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Combine licenças padrão e premium de acordo com o uso e o orçamento da sua equipe. | Teste o ChatGPT Business já | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1143352688624284",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Use os dados do espaço de trabalho para ver onde as equipes usam o ChatGPT e como ele faz a diferença. | Teste o ChatGPT Business já | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pt-BR/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+}
+]
+}

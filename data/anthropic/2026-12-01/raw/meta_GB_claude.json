@@ -1,0 +1,297 @@
+{
+"market": "GB",
+"page": "Claude",
+"page_id": "989603317562933",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~27",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=989603317562933",
+"cards_loaded": 15,
+"ads": [
+{
+"id": "1572137771345552",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:15",
+"imgs": 1,
+"text": "Customers count on Stripe to move $1.9 trillion. Stripe counts on Claude for code that’s not allowed to fail. | CLAUDE.COM | Stripe counts on Claude | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "1069440752823079",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:15",
+"imgs": 1,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "1124772813884751",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:06",
+"imgs": 1,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "1829627434819554",
+"start": "Nov 19, 2026",
+"multi": false,
+"nads": null,
+"adv": "Claude",
+"video": "0:44",
+"imgs": 1,
+"text": "Every 20 minutes, Tony the Rigatoni tells you to sit up straight. | Built in an afternoon with Claude Opus 5.5 and Claude Design. | CLAUDE.COM | Claude | Sign up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/overview",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1566514075516987",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:49",
+"imgs": 1,
+"text": "Have an idea only you can see? Claude can help you actually build it, start to finish. | HTTPS://CLAUDE.COM/PRODUCT/OVERVIEW | Try Claude | Build it with Claude | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/overview",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1494533669189193",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:06",
+"imgs": 1,
+"text": "Customers count on Stripe to move $1.9 trillion. Stripe counts on Claude for code that’s not allowed to fail. | CLAUDE.COM | Stripe counts on Claude | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "2725888384496758",
+"start": "Nov 19, 2026",
+"multi": false,
+"nads": null,
+"adv": "AskCatgpt with Claude",
+"video": "1:22",
+"imgs": 1,
+"text": "What the hell are Fable, Opus, Sonnet, and Haiku? | These are the 4 model classes of @claudeai | In order from MOST to LEAST intelligent, it’s: | Fable | Opus | Sonnet | Haiku | When should you use each? | Well, the more intelligent the model, the more complex of tasks it can handle, and t | Sign up",
+"text_truncated": true,
+"link": {
+"host": "claude.com",
+"path": "/product/overview",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1509708357637297",
+"start": "Nov 26, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1889638352461345",
+"start": "Nov 19, 2026",
+"multi": false,
+"nads": null,
+"adv": "Anna with Claude",
+"video": "0:52",
+"imgs": 1,
+"text": "Letting @claudeai take care of the admin so I can focus on what really matters: cooking, creative menus, and sourcing the highest quality ingredients. | Sponsored by Anthropic #claudepartner | CLAUDE.COM | Anna | Sign up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/overview",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1173181178490620",
+"start": "Nov 26, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1832044174379389",
+"start": "Nov 26, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2355253308571682",
+"start": "Nov 19, 2026",
+"multi": false,
+"nads": null,
+"adv": "Lucas Viegas with Claude",
+"video": "0:04",
+"imgs": 1,
+"text": "the blueprint @claudeai #ad | CLAUDE.COM | Lucas Viegas | Sign up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/overview",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2737011530088166",
+"start": "Nov 26, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "958319863809911",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:06",
+"imgs": 1,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "1191916580037141",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:15",
+"imgs": 1,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+}
+]
+}

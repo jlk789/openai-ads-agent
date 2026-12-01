@@ -1,0 +1,297 @@
+{
+"market": "US",
+"page": "Claude",
+"page_id": "989603317562933",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~160",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=989603317562933",
+"cards_loaded": 23,
+"ads": [
+{
+"id": "2292817634595573",
+"start": "Nov 17, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2301001317350668",
+"start": "Nov 17, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1178454401789079",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "HTTPS://CLAUDE.COM/PRODUCT/CLAUDE-CODE | Download",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/claude-code",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2556207274790793",
+"start": "Nov 17, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2011492222851939",
+"start": "Nov 24, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": "0:15",
+"imgs": 1,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "1181988091440314",
+"start": "Nov 24, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": "0:06",
+"imgs": 1,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "1203475522107456",
+"start": "Nov 17, 2026",
+"multi": true,
+"nads": 4,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/get-claude-team-plan",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2093237281327093",
+"start": "Nov 24, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/pratham-international",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1881038649745820",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "HTTPS://CLAUDE.COM/PRODUCT/CLAUDE-CODE | Download",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/claude-code",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1652566013283805",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "HTTPS://CLAUDE.COM/PRODUCT/CLAUDE-CODE | Download",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/claude-code",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1866234577719430",
+"start": "Nov 24, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": "0:06",
+"imgs": 1,
+"text": "Customers count on Stripe to move $1.9 trillion. Stripe counts on Claude for code that’s not allowed to fail. | CLAUDE.COM | Stripe counts on Claude | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+}
+},
+{
+"id": "1690373516043158",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "HTTPS://CLAUDE.COM/PRODUCT/CLAUDE-CODE | Download",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/claude-code",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1661456868857981",
+"start": "Nov 24, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": "0:15",
+"imgs": 1,
+"text": "CLAUDE.COM | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/pratham-international",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2122490561719905",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "HTTPS://CLAUDE.COM/PRODUCT/CLAUDE-CODE | Download",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/claude-code",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "29288224424120528",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": 3,
+"adv": "Claude",
+"video": null,
+"imgs": 2,
+"text": "HTTPS://CLAUDE.COM/PRODUCT/CLAUDE-CODE | Download",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/product/claude-code",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+}
+]
+}

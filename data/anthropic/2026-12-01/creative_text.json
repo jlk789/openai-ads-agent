@@ -1,0 +1,145 @@
+{
+ "about": "Words visible inside the creative of Anthropic ads that carry no copy of their own, transcribed by hand from the Meta Ad Library on 2026-12-01 (Claude, in the Claude desktop app's built-in browser, reading each creative at its full served size). Source 'image': the static image shown on the ad's library card. Source 'video_poster': the video's poster frame only; the rest of the video was not watched, so words later in it are missing. Where an ad has several versions, the version shown on its card. The Claude wordmark above the headline is left out; the Claude Code lockup is kept because it names the product. Lines are separated by ' | '.",
+ "ads": {
+  "1069440752823079": {
+   "text_in_creative": "Over 75,000 organizations count on Palo Alto Networks | Palo Alto Networks counts on Claude",
+   "source": "video_poster",
+   "creative": "story_paloalto"
+  },
+  "1113065304672215": {
+   "text_in_creative": "Turn your team’s to-do list into finished work | Get a Claude Team plan",
+   "source": "image",
+   "creative": "team_todo"
+  },
+  "1124772813884751": {
+   "text_in_creative": "5 million businesses count on Stripe | Stripe counts on Claude",
+   "source": "video_poster",
+   "creative": "story_stripe"
+  },
+  "1156945077271382": {
+   "text_in_creative": "Sign up. Invite your team. Get to work. | A Claude Team plan, up and running in minutes",
+   "source": "image",
+   "creative": "team_invite"
+  },
+  "1173181178490620": {
+   "text_in_creative": "Turn your team’s to-do list into finished work | Get a Claude Team plan",
+   "source": "image",
+   "creative": "team_todo"
+  },
+  "1178454401789079": {
+   "text_in_creative": "Claude Code | Here for the red build | > CI is red on main and I didn't touch anything | Bash(gh run view --log-failed) users.ts:14: lastLogin possibly undefined | Bash(git log -1 src/api/users.ts) 40 minutes ago: make lastLogin optional | Update(src/api/users.ts) ✓ null-checked lastLogin, fix PR green",
+   "source": "image",
+   "creative": "code_red_build"
+  },
+  "1181988091440314": {
+   "text_in_creative": "Over 75,000 organizations count on Palo Alto Networks | Palo Alto Networks counts on Claude",
+   "source": "video_poster",
+   "creative": "story_paloalto"
+  },
+  "1191916580037141": {
+   "text_in_creative": "5 million businesses count on Stripe | Stripe counts on Claude",
+   "source": "video_poster",
+   "creative": "story_stripe"
+  },
+  "1203475522107456": {
+   "text_in_creative": "Sign up over coffee. Get Claude’s help before lunch. | Bring a Claude Team plan to your company",
+   "source": "image",
+   "creative": "team_coffee"
+  },
+  "1509708357637297": {
+   "text_in_creative": "From sign-up to your first finished task | A Claude Team plan, ready on day one",
+   "source": "image",
+   "creative": "team_signup_task"
+  },
+  "1652566013283805": {
+   "text_in_creative": "Claude Code | Here for the pager alert | > worker pod restarts every 6 hours. find out why | Bash(kubectl describe pod worker) OOMKilled, 4 restarts today, limit 512Mi | Grep(emitter.on) listener added per message, never removed (consumer.ts:88) | Update(src/queue/consumer.ts) ✓ Removed in cleanup. Memory flat over 50k messages",
+   "source": "image",
+   "creative": "code_pager"
+  },
+  "1661456868857981": {
+   "text_in_creative": "Learning in rural India counts on Pratham | Pratham counts on Claude",
+   "source": "video_poster",
+   "creative": "story_pratham"
+  },
+  "1690373516043158": {
+   "text_in_creative": "Claude Code | Here for the pager alert | > worker pod restarts every 6 hours. find out why | Bash(kubectl describe pod worker) OOMKilled, 4 restarts today, limit 512Mi | Grep(emitter.on) listener added per message, never removed (consumer.ts:88) | Update(src/queue/consumer.ts) ✓ Removed in cleanup. Memory flat over 50k messages",
+   "source": "image",
+   "creative": "code_pager"
+  },
+  "1733301331562928": {
+   "text_in_creative": "Over 75,000 organizations count on Palo Alto Networks | Palo Alto Networks counts on Claude",
+   "source": "video_poster",
+   "creative": "story_paloalto"
+  },
+  "1832044174379389": {
+   "text_in_creative": "Sign up. Invite your team. Get to work. | A Claude Team plan, up and running in minutes",
+   "source": "image",
+   "creative": "team_invite"
+  },
+  "1836180081026955": {
+   "text_in_creative": "From sign-up to your first finished task | A Claude Team plan, ready on day one",
+   "source": "image",
+   "creative": "team_signup_task"
+  },
+  "1881038649745820": {
+   "text_in_creative": "Claude Code | Here for the red build | > CI is red on main and I didn't touch anything | Bash(gh run view --log-failed) users.ts:14: lastLogin possibly undefined | Bash(git log -1 src/api/users.ts) 40 minutes ago: make lastLogin optional | Update(src/api/users.ts) ✓ null-checked lastLogin, fix PR green",
+   "source": "image",
+   "creative": "code_red_build"
+  },
+  "2011492222851939": {
+   "text_in_creative": "5 million businesses count on Stripe | Stripe counts on Claude",
+   "source": "video_poster",
+   "creative": "story_stripe"
+  },
+  "2093237281327093": {
+   "text_in_creative": "Learning in rural India counts on Pratham | Pratham counts on Claude",
+   "source": "image",
+   "creative": "story_pratham"
+  },
+  "2122490561719905": {
+   "text_in_creative": "Claude Code | Here for the friday hotfix | > prod is throwing 500s on checkout, release is frozen in 10 min | Bash(git log --since=\"2 hours ago\") 3 commits, 1 touches checkout | Update(src/checkout/totals.ts) Default discount to 0. Removing a coupon left it undefined, so totals() threw | Bash(npm test -- checkout) ✓ 86 passed. PR #913 ready, 6 min to spare",
+   "source": "image",
+   "creative": "code_hotfix"
+  },
+  "2292817634595573": {
+   "text_in_creative": "From sign-up to your first finished task | A Claude Team plan, ready on day one",
+   "source": "image",
+   "creative": "team_signup_task"
+  },
+  "2301001317350668": {
+   "text_in_creative": "Turn your team’s to-do list into finished work | Get a Claude Team plan",
+   "source": "image",
+   "creative": "team_todo"
+  },
+  "2556207274790793": {
+   "text_in_creative": "Sign up. Invite your team. Get to work. | A Claude Team plan, up and running in minutes",
+   "source": "image",
+   "creative": "team_invite"
+  },
+  "2586133278480064": {
+   "text_in_creative": "Sign up over coffee. Get Claude’s help before lunch. | Bring a Claude Team plan to your company",
+   "source": "image",
+   "creative": "team_coffee"
+  },
+  "2592253814618777": {
+   "text_in_creative": "5 million businesses count on Stripe | Stripe counts on Claude",
+   "source": "video_poster",
+   "creative": "story_stripe"
+  },
+  "2737011530088166": {
+   "text_in_creative": "Sign up over coffee. Get Claude’s help before lunch. | Bring a Claude Team plan to your company",
+   "source": "image",
+   "creative": "team_coffee"
+  },
+  "29288224424120528": {
+   "text_in_creative": "Claude Code | Here for the friday hotfix | > prod is throwing 500s on checkout, release is frozen in 10 min | Bash(git log --since=\"2 hours ago\") 3 commits, 1 touches checkout | Update(src/checkout/totals.ts) Default discount to 0. Removing a coupon left it undefined, so totals() threw | Bash(npm test -- checkout) ✓ 86 passed. PR #913 ready, 6 min to spare",
+   "source": "image",
+   "creative": "code_hotfix"
+  },
+  "958319863809911": {
+   "text_in_creative": "Over 75,000 organizations count on Palo Alto Networks | Palo Alto Networks counts on Claude",
+   "source": "video_poster",
+   "creative": "story_paloalto"
+  }
+ }
+}

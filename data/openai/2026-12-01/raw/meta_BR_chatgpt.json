@@ -1,0 +1,297 @@
+{
+"market": "BR",
+"page": "ChatGPT",
+"page_id": "616148004918000",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~98",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=616148004918000",
+"cards_loaded": 21,
+"ads": [
+{
+"id": "2217283738851065",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Visualizar a transformação da sua casa nunca foi tão fácil. | Crie imagens com ChatGPT. | Experimente o ChatGPT gratuitamente. | Install Now",
+"text_truncated": false,
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "1708559167615452",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:15",
+"imgs": 1,
+"text": "Bring any idea to life in any image size with ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "2334573937297504",
+"start": "Oct 7, 2026",
+"multi": false,
+"nads": null,
+"adv": "propdepartment with ChatGPT",
+"video": "2:54",
+"imgs": 1,
+"text": "Let me show you how I use ChatGPT as part of my workflow! It helps me research, plan, and learn faster so I can spend more time on the fun stuff. @chatgpt #chatgpt_partner | CHATGPT.COM | propdepartment | See details",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "q"
+}
+},
+{
+"id": "1437530358338470",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Vire um desenho divertido com o ChatGPT Imagens | Experimente grátis | Install Now",
+"text_truncated": false,
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "1827348614971129",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Descubra uma nova forma de fazer seu negócio crescer com o ChatGPT Anúncios. | Anuncie hoje no ChatGPT | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "ads.openai.com",
+"path": "/pt-BR",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1006483005803456",
+"start": "Oct 16, 2026",
+"multi": true,
+"nads": 3,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Sonhe alto com qualquer tamanho de imagem, agora no ChatGPT Imagens. | Crie com o ChatGPT Imagens | Install Now",
+"text_truncated": false,
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "2360489028094445",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Encontre sua melhor paleta de cores com o ChatGPT grátis | 1. Clique | 2. Envie sua foto | 3. Receba sua análise | Experimente o ChatGPT agora | Install Now",
+"text_truncated": false,
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "29314219578235946",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1133557409122501",
+"start": "Oct 7, 2026",
+"multi": false,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:25",
+"imgs": 1,
+"text": "CHATGPT.COM | Bring your craziest ideas to life with ChatGPT. | Learn more",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "q"
+}
+},
+{
+"id": "1686965959654178",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Veja como buscam presentes no ChatGPT e por que anunciar lá. Gaste R$ 450 e ganhe R$ 450 em crédito. Aplicam-se termos. | Teste o ChatGPT Anúncios | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "ads.openai.com",
+"path": "/pt-BR/holiday",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "4679309475726900",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Descubra o ChatGPT Plus. Pesquisas muito mais detalhadas por apenas BRL 99.90/mês. | Experimente o ChatGPT Plus agora. | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pricing/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1116406157948742",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Descubra o ChatGPT Go. Faça mais uploads de arquivos por apenas BRL 39.99/mês. | Experimente o ChatGPT Go agora. | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pricing/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1173660151994103",
+"start": "Nov 12, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Com o ChatGPT Plus, escolha o modelo mais inteligente para suas tarefas mais complexas. | Mude para o ChatGPT Plus | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pricing/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1157287063500619",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:17",
+"imgs": 1,
+"text": "Turn your image into any art style you can imagine with ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "29285946871090867",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:18",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+}
+]
+}

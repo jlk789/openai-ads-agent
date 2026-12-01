@@ -1,0 +1,32 @@
+{
+"market": "BR",
+"page": "Claude",
+"page_id": "989603317562933",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~1",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=989603317562933",
+"cards_loaded": 1,
+"ads": [
+{
+"id": "1486952900022616",
+"start": "Nov 24, 2026",
+"multi": true,
+"nads": null,
+"adv": "Claude",
+"video": "0:15",
+"imgs": 2,
+"text": "Customers count on Stripe to move $1.9 trillion. Stripe counts on Claude for code that’s not allowed to fail. | CLAUDE.COM | Stripe counts on Claude | Learn More",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "customer"
+},
+"footer_removed": true
+}
+]
+}

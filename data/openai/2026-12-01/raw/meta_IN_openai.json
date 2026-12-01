@@ -1,0 +1,202 @@
+{
+"market": "IN",
+"page": "OpenAI",
+"page_id": "434609730060978",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~10",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=434609730060978",
+"cards_loaded": 10,
+"ads": [
+{
+"id": "1683084703235190",
+"start": "Oct 6, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:30",
+"imgs": 1,
+"text": "ChatGPT for Teens is designed to help teens think critically and learn, with built-in protections for teens and additional controls for parents. | ChatGPT for Teens | Learn how ChatGPT helps teens learn and create with built-in protections and parental controls designed for safe, respon | Learn More",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/parent-resources/",
+"camp": "07323169_us_rpt_oai_awa_262h_youth_safety_na_soc_met_reach_07338528",
+"cont": "07323169_youth_safety_us_soc_met_met_cpm_auc_cpm_262h_mlti_a25pl_nu_vid_nu_reach_pr_na_07341143",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1468712415071401",
+"start": "Sep 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:30",
+"imgs": 1,
+"text": "Two blind brothers use ChatGPT to navigate life, run their nonprofit, and expand what’s possible for the blind community. | How ChatGPT helps two blind brothers navigate life and work | How Bradford and Bryan Manning use ChatGPT to navigate vision loss, grow Two Blind Brothers, and supp | Learn More",
+"text_truncated": true,
+"link": {
+"host": "openai.com",
+"path": "/index/two-blind-brothers/",
+"camp": "07319385_us_rpt_oai_awa_262h_stories_t1_na_soc_met_tier_1_user_stories_07351887",
+"cont": "07319385_tier_1_user_stories_soc_met_met_cpm_auc_cpm_262h_mlti_a1854_nu_vid_nu_tier_1_pr_na_07351888",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1440640934835574",
+"start": "Oct 6, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:30",
+"imgs": 1,
+"text": "ChatGPT for Teens is designed to help teens think critically and learn, with built-in protections for teens and additional controls for parents. | ChatGPT for Teens | Learn how ChatGPT helps teens learn and create with built-in protections and parental controls designed for safe, respon | Learn More",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/parent-resources/",
+"camp": "07323169_us_rpt_oai_awa_262h_youth_safety_na_soc_met_reach_07338528",
+"cont": "07323169_youth_safety_us_soc_met_met_cpm_auc_cpm_262h_mlti_a25pl_nu_vid_nu_reach_pr_na_07341143",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1437209841724619",
+"start": "Oct 21, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:15",
+"imgs": 1,
+"text": "At Lowe’s stores nationwide, OpenAI powers Mylow Companion, helping Lowe’s Red Vest Associates access project expertise. | Helping Lowe’s associates answer with confidence. | Learn More",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/index/lowes/",
+"camp": "07501005_us_b2b_bdm_cns_262h_business_decision_makers_na_soc_met_intelligence_at_work_ _manifesto_07514470",
+"cont": "07501005_business_decision_makers_soc_met_met_clk_auc_cpm_262h_mlti_a18pl_nu_vid_nu_intelligence_at_work_pr_na_07514510",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "2628611394239076",
+"start": "Nov 19, 2026",
+"multi": false,
+"nads": null,
+"adv": "Creating Anything with OpenAI",
+"video": "1:41",
+"imgs": 1,
+"text": "I spent weeks building a robot to help clean up my city 😅 Where should we go next? | #chatgpt_partner  Btw the guy in the video @cleaningupcalgary is a bit of a local legend and is doing amazing things for the community and also special thanks to @green.yyc for helping me with this eff | Learn more",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": "07524635_us_rpt_boosting_cns_26q4_reputation_na_soc_met_nu_07525237",
+"cont": "07524635_reputation_soc_met_met_clk_auc_cpm_262h_mlti_a18pl_nu_vid_nu_boosting_pr_na_07525330",
+"prompt": null,
+"keys": "utm_source,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1552249823411702",
+"start": "Nov 26, 2026",
+"multi": false,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:30",
+"imgs": 1,
+"text": "You know them by heart. We know what’s out there. Shop with ChatGPT. | CHATGPT.COM | Shop for gifts with ChatGPT | Shop now",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": "07701848_us_b2c_hsh_cns_262h_holiday_shopping_na_soc_met_auction_07710695",
+"cont": "07701848_holiday_shopping_soc_met_met_clk_auc_cpc_262h_mlti_a1844_nu_vid_nu_holiday_shopping_pr_na_07710699",
+"prompt": "Build an interactive holiday gift guide for everyone on my list. Use relevant things you already kno",
+"keys": "mfr,prompt,mode,utm_medium,utm_campaign,utm_content,c_id,c_agid,c_crid,mte_id"
+}
+},
+{
+"id": "1694468338687110",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Transform how work gets done and delivered with ChatGPT Enterprise | Try ChatGPT Enterprise | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "28817234237905611",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "With the full context of your business, ChatGPT can help teams make better decisions and get more done. | Try ChatGPT Enterprise | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1155958993467339",
+"start": "Nov 11, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Manage permissions, workspace settings, and company data with confidence. | Contact sales | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1708380677314766",
+"start": "Nov 12, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Unlock new levels of productivity with ChatGPT Enterprise | Try ChatGPT Enterprise | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+}
+]
+}

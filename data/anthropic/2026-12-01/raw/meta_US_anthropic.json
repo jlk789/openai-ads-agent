@@ -1,0 +1,202 @@
+{
+"market": "US",
+"page": "Anthropic",
+"page_id": "103368781769414",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~79",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=103368781769414",
+"cards_loaded": 11,
+"ads": [
+{
+"id": "1968108771175351",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": 9,
+"adv": "Anthropic",
+"video": null,
+"imgs": 2,
+"text": "As case loads grow at Arkana Labs, they’re using Claude to help process paperwork, so patients still get results the day after a biopsy.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/arkana-labs",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1141949978807011",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": 10,
+"adv": "Anthropic",
+"video": "0:10",
+"imgs": 1,
+"text": "Bama Sea Products built custom tools with Claude to uphold the quality and safety standards they’ve always stood for.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/bama",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "4667265033521606",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": 4,
+"adv": "Anthropic",
+"video": null,
+"imgs": 2,
+"text": "VH Blackinton has handcrafted first-responder badges since 1852, and used Claude to turn institutional knowledge into a living record for the team.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/blackinton",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1152886367329006",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": null,
+"adv": "Anthropic",
+"video": null,
+"imgs": 2,
+"text": "In a new poll, 75% of MA voters support published safety plans, serious incident reports, and non-compliance penalties for the largest AI companies. | CLAUDE.COM | AI transparency and accountability | New poll shows Massachusetts voters use AI regularly, but fear potential catastrophic | Learn more",
+"text_truncated": true,
+"link": {
+"host": "massincpolling.com",
+"path": "/our-work/massachusetts-voters-support-state-oversight-of-powerful-ai-models-to-mitigate-risks-of-catastrophic-impacts",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "29702131542745580",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": 2,
+"adv": "Anthropic",
+"video": null,
+"imgs": 2,
+"text": "SoFlo founders Luis Galarza and Laura Gutierrez use Claude to diagnose equipment, translate for crews, and log every job.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/soflo",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2174628450098486",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": 10,
+"adv": "Anthropic",
+"video": "0:10",
+"imgs": 1,
+"text": "VH Blackinton has handcrafted first-responder badges since 1852, and used Claude to turn institutional knowledge into a living record for the team.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/blackinton",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "29934465149470107",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": 10,
+"adv": "Anthropic",
+"video": "0:10",
+"imgs": 1,
+"text": "VH Blackinton has handcrafted first-responder badges since 1852, and uses Claude to help keep operations on track without changing their craft.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/blackinton",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2926793481029832",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": null,
+"adv": "Anthropic",
+"video": "0:10",
+"imgs": 1,
+"text": "In a new poll, 75% of MA voters support published safety plans, serious incident reports, and non-compliance penalties for the largest AI companies. | WWW.MASSINCPOLLING.COM | AI transparency and accountability | See details",
+"text_truncated": false,
+"link": {
+"host": "massincpolling.com",
+"path": "/our-work/massachusetts-voters-support-state-oversight-of-powerful-ai-models-to-mitigate-risks-of-catastrophic-impacts",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1474239004202459",
+"start": "Nov 30, 2026",
+"multi": false,
+"nads": 10,
+"adv": "Anthropic",
+"video": "0:10",
+"imgs": 1,
+"text": "As case loads grow at Arkana Labs, they’re using Claude to help process paperwork, so patients still get results the day after a biopsy.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/arkana-labs",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1624425173031111",
+"start": "Nov 30, 2026 · Total active time 23 hrs",
+"multi": false,
+"nads": 9,
+"adv": "Anthropic",
+"video": "0:06",
+"imgs": 1,
+"text": "SoFlo founders Luis Galarza and Laura Gutierrez use Claude to diagnose equipment, translate for crews, and log every job.",
+"text_truncated": false,
+"link": {
+"host": "claude.com",
+"path": "/customers/soflo",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+}
+]
+}

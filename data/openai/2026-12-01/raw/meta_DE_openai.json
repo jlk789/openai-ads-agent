@@ -1,0 +1,202 @@
+{
+"market": "DE",
+"page": "OpenAI",
+"page_id": "434609730060978",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~39",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=434609730060978",
+"cards_loaded": 30,
+"ads": [
+{
+"id": "1471665185032333",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Definiere neu, wie Arbeit erledigt und abgeliefert wird. Mit ChatGPT Enterprise. | ChatGPT Enterprise testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2174367896448166",
+"start": "Oct 22, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Definiere neu, wie Arbeit erledigt und abgeliefert wird. Mit ChatGPT Business. | ChatGPT Business testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1721843286125394",
+"start": "Oct 29, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:15",
+"imgs": 1,
+"text": "Initiative bewertet, Empfehlung steht. | Hilf deinem Team, die richtige Entscheidung zu treffen | – mit ChatGPT Business | ChatGPT Business testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1827461691730530",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Halte deinem Team den Rücken frei: Für vollen Fokus auf Prioritäten, schnelle Problemlösung und bessere Ergebnisse. | ChatGPT Enterprise testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "openai.com",
+"path": "/contact-sales/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1479457447577613",
+"start": "Oct 29, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:15",
+"imgs": 1,
+"text": "Schneller von der Entwicklung zum Launch – ChatGPT Business hilft beim Testen, Bugfixen und der Vorbereitung des Rollouts. | ChatGPT Business testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1671945704507114",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Wachsen ohne Wachstumsschmerzen: ChatGPT Business schafft die Basis für flüssige Workflows in deinem Unternehmen. | Teste ChatGPT Business | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2212896442946052",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Volle Kontrolle über Berechtigungen, Workspace-Einstellungen und Unternehmensdaten | ChatGPT Business testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1929934625081044",
+"start": "Nov 20, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Wachsen ohne Wachstumsschmerzen: ChatGPT Business schafft die Basis für flüssige Workflows in deinem Unternehmen. | Teste ChatGPT Business | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2331310040980996",
+"start": "Nov 19, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": null,
+"imgs": 2,
+"text": "Workspace-Eigentümer:innen: Jetzt auf ChatGPT Business upgraden, zu Weihnachten mehr erledigen und neue Kund:innen gewinnen. | Mach mehr aus Weihnachten | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/explore/team/ads-credits",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "1129351869457600",
+"start": "Oct 29, 2026",
+"multi": true,
+"nads": null,
+"adv": "OpenAI",
+"video": "0:14",
+"imgs": 1,
+"text": "Validiere deine Prognosen, bevor du ins Meeting gehst – mit ChatGPT Business | ChatGPT Business testen | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/de-DE/business/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+}
+]
+}

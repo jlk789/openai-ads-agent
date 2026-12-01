@@ -1,0 +1,297 @@
+{
+"market": "US",
+"page": "ChatGPT",
+"page_id": "616148004918000",
+"collected": "2026-12-01",
+"sort": "total_impressions desc",
+"active_count": "~390",
+"url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=616148004918000",
+"cards_loaded": 27,
+"ads": [
+{
+"id": "1098521139559391",
+"start": "Oct 19, 2026",
+"multi": false,
+"nads": null,
+"adv": "Adamboro - Instagram with ChatGPT",
+"video": "1:15",
+"imgs": 1,
+"text": "Volcanic Lava Bread in Iceland 🤯🌋 Somehow the floor is so hot you can literally BAKE BREAD underground. So I made it myself, with a little help from @ChatGPT #ChatGPT_Partner #Iceland #travel #bucketlist | CHATGPT.COM | Adamboro - Instagram | Learn more",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me communicate naturally with a local in their language using ChatGPT. First, ask where I am, w",
+"keys": "prompt"
+}
+},
+{
+"id": "1708559167615452",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:15",
+"imgs": 1,
+"text": "Bring any idea to life in any image size with ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "2334573937297504",
+"start": "Oct 7, 2026",
+"multi": false,
+"nads": null,
+"adv": "propdepartment with ChatGPT",
+"video": "2:54",
+"imgs": 1,
+"text": "Let me show you how I use ChatGPT as part of my workflow! It helps me research, plan, and learn faster so I can spend more time on the fun stuff. @chatgpt #chatgpt_partner | CHATGPT.COM | propdepartment | See details",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "q"
+}
+},
+{
+"id": "29314219578235946",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1133557409122501",
+"start": "Oct 7, 2026",
+"multi": false,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:25",
+"imgs": 1,
+"text": "CHATGPT.COM | Bring your craziest ideas to life with ChatGPT. | Learn more",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "q"
+}
+},
+{
+"id": "1826503668714839",
+"start": "Oct 7, 2026",
+"multi": false,
+"nads": null,
+"adv": "Yohnmav with ChatGPT",
+"video": "1:34",
+"imgs": 1,
+"text": "This banquet hall above my bowling alley sat empty for years. @chatgpt helped me organize my ideas and research the market, so I could focus on turning it into a business. #ChatGPT_Partner | CHATGPT.COM | Yohnmav | Learn more",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "q"
+}
+},
+{
+"id": "1157287063500619",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:17",
+"imgs": 1,
+"text": "Turn your image into any art style you can imagine with ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1814650246414179",
+"start": "Nov 18, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "With ChatGPT Plus, you can choose the smartest model for your most complex tasks. | Upgrade to ChatGPT Plus | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pricing/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "29285946871090867",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:18",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1851208729658278",
+"start": "Oct 15, 2026",
+"multi": true,
+"nads": 2,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "Turn yourself into your own caricature with ChatGPT Images. | Try ChatGPT Images for free | Install Now",
+"text_truncated": false,
+"link": {
+"host": "play.google.com",
+"path": "/store/apps/details",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "id"
+}
+},
+{
+"id": "1853905442541487",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:16",
+"imgs": 1,
+"text": "Turn your image into any art style you can imagine with ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1463647869252764",
+"start": "Nov 18, 2026",
+"multi": true,
+"nads": 4,
+"adv": "ChatGPT",
+"video": null,
+"imgs": 2,
+"text": "With ChatGPT Plus, you can choose the smartest model for your most complex tasks. | Upgrade to ChatGPT Plus | Sign Up",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/pricing/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": ""
+}
+},
+{
+"id": "2488097068384271",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:18",
+"imgs": 1,
+"text": "Bring your ideas to life with text in multiple languages | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1865976747731044",
+"start": "Nov 10, 2026",
+"multi": true,
+"nads": null,
+"adv": "ChatGPT",
+"video": "0:20",
+"imgs": 1,
+"text": "Turn any idea into a finished design with layouts and text using ChatGPT Images. | Imagine what you make | Learn More",
+"text_truncated": false,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": "Help me choose one of these five image experiences: a visual identity, a travel postcard, retro arca",
+"keys": "mfr,prompt"
+}
+},
+{
+"id": "1596451002277766",
+"start": "Oct 7, 2026",
+"multi": false,
+"nads": null,
+"adv": "Apollo Health & Fitness with ChatGPT",
+"video": "1:24",
+"imgs": 1,
+"text": "Save Your Life With Meal Prep and @chatgpt ‼️ | Meal prep these bad BOYS and get my meal plans in my bio. @ChatGPT helps me ideate and iterate all of my recipes and can be used for so much more than you think! ❤️ | 😱Macros For Each Burger: | 509 Calories | 51g Protein | 38g Carbs | 17 | See details",
+"text_truncated": true,
+"link": {
+"host": "chatgpt.com",
+"path": "/",
+"camp": null,
+"cont": null,
+"prompt": null,
+"keys": "q"
+}
+}
+]
+}

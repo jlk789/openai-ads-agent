@@ -34,12 +34,33 @@ python3 eval/score.py full                   # scores the 53 reference ads withi
 python3 agent/report.py full
 ```
 
+## Second collection and the Anthropic comparison (2026-12-01)
+
+The same six markets were collected again on 1 December 2026, for OpenAI and for Anthropic (the Claude and Anthropic Meta pages), with a recorded procedure: `collect/README.md`. The agent now takes `--brand` and `--data`:
+
+- `agent/brands.py` holds what differs by brand: page IDs, label set, prompt folder, whether campaign names follow a known convention, and which hosts count as the product.
+- OpenAI keeps prompt v2 and `agent/taxonomy.py` unchanged, so its rerun is comparable with 23 November. `agent/taxonomy_anthropic.py` shares every definition except the product list.
+- Most of Anthropic's ads carry no copy of their own; the words are inside the image or video. Those words were transcribed by hand into `data/anthropic/2026-12-01/creative_text.json` (see the file's `about` note) and the agent reads them as copy.
+- `agent/compare.py` compares one brand across two dates, or two brands on one date.
+
+```
+python3 agent/tag.py --prompt v2 --run openai-2026-12-01 --data data/openai/2026-12-01
+python3 eval/score.py openai-2026-12-01 --data data/openai/2026-12-01
+python3 agent/report.py openai-2026-12-01 --data data/openai/2026-12-01
+python3 agent/tag.py --brand anthropic --prompt v2 --run anthropic-2026-12-01 --data data/anthropic/2026-12-01
+python3 eval/score.py anthropic-2026-12-01 --ref eval/anthropic/reference.jsonl --data data/anthropic/2026-12-01
+python3 agent/report.py anthropic-2026-12-01 --brand anthropic --data data/anthropic/2026-12-01
+python3 agent/compare.py runs --brand openai --old data:full --new data/openai/2026-12-01:openai-2026-12-01 --watch 1436579251705079
+python3 agent/compare.py brands --a openai:data/openai/2026-12-01:openai-2026-12-01 --b anthropic:data/anthropic/2026-12-01:anthropic-2026-12-01
+```
+
 ## Limits
 
 - Meta's library shows ads that **reached** a country, sorted by impressions, with no spend. The top 25 per market is a sample, not the account.
 - Google creatives render as images and iframes; only counts were collected.
 - The reference labels were written by one person. Treat accuracy as agreement with a documented standard, not ground truth.
 - Link checks were run logged out in one desktop browser.
+- The Anthropic transcriptions cover each video's poster frame only, and the version of each ad shown on its library card.
 
 ## Licence
 
