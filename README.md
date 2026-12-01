@@ -2,7 +2,7 @@
 
 A small agent that reads OpenAI's public paid-social ads, labels each one, checks its link and tracking, and reports gaps by market. It comes with an eval and a failure log, because an agent you can't grade isn't one you can put in front of a media budget.
 
-Built by James Kupka, November 2026, as a proof piece for OpenAI's Head of Performance Marketing role. Public data only.
+Built by James Kupka, November 2026. Public data only.
 
 ## What it does
 
